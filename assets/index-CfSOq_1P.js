@@ -441,6 +441,39 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - احذف شرائح الأسئلة الزائدة غير المستخدمة من القالب، أو أضف شرائح بنفس التصميم عند الحاجة.
 - **الشريحة الأخيرة في كل اختبار تكويني: نموذج الإجابة الرسمي** في شريحة واحدة، بنفس مواصفات نموذج إجابة اختبار نهاية الفصل (البند التاسع)، مع كتابة الدرجة الكلية 20.
 
+# ثامناً مكرر (1): ربط المذكرة والاختبارات التكوينية بالتقويم الأكاديمي
+
+**لا تعدّل الخطة نفسها:** لا تغيّر تواريخ الأهداف المكتوبة فيها ولا تضف إليها تواريخ. المطلوب هو أن تبني أنت جدولاً زمنياً لتدريس الأهداف حسب التقويم الأكاديمي، وتبني عليه المذكرة والاختباريْن التكوينيين.
+
+## مواعيد التقويم الأكاديمي 2026-2027 (وزارة التربية والتعليم)
+
+| الفصل | بداية الدراسة للطلبة | إجازات لا تُحسب أيام تدريس | بداية اختبارات نهاية الفصل | آخر يوم لإنهاء جميع الأهداف |
+|---|---|---|---|---|
+| الأول | 31 أغسطس 2026 | منتصف الفصل 12–16 أكتوبر 2026 | 25 نوفمبر 2026 | 18 نوفمبر 2026 |
+| الثاني | 4 يناير 2027 | عيد الفطر 8–12 مارس 2027 | 22 مارس 2027 (التقييمات المدرسية الختامية) | 15 مارس 2027 |
+| الثالث | 12 أبريل 2027 | عيد الأضحى 15–18 مايو 2027، ورأس السنة الهجرية 6 يونيو 2027 | 16 يونيو 2027 | 9 يونيو 2027 |
+
+- أيام الدراسة من الاثنين إلى الجمعة.
+- حدد الفصل الدراسي من الخطة المرفقة، واستخدم مواعيده فقط.
+
+## الجدول الزمني للأهداف
+
+1. وزّع أهداف الخطة بترتيبها الوارد فيها على أسابيع الفصل، من بداية الدراسة حتى **آخر يوم لإنهاء جميع الأهداف** في الجدول أعلاه، أي قبل بداية اختبارات نهاية الفصل بأسبوع.
+2. حدد لكل هدف **تاريخ بداية وتاريخ نهاية** لتدريسه، مع استبعاد الإجازات، وتوزيع الوقت حسب حجم الهدف وعدد دروسه.
+3. لا تضع أي هدف بعد آخر يوم لإنهاء الأهداف.
+4. إذا كان تاريخ اليوم قد تجاوز بداية الفصل، ابدأ الجدول من تاريخ اليوم، وأخبر المعلم بذلك.
+
+## في المذكرة التعليمية
+
+- أضف في أول المذكرة جدولاً بعنوان «الجدول الزمني لتدريس الأهداف» بالأعمدة: الهدف، الدروس المرتبطة به، من تاريخ، إلى تاريخ.
+- رتّب دروس المذكرة حسب هذا الجدول، واكتب تحت عنوان كل هدف أو درس فترة تدريسه (من – إلى).
+
+## في الاختبارين التكوينيين
+
+- **النصف الأول من الأهداف:** هو أهداف الجدول التي تنتهي أولاً. اذكر تاريخ انتهاء آخر هدف فيها، فالاختبار التكويني الأول يكون بعده، ويحدد المعلم موعده بالضبط.
+- **النصف الثاني من الأهداف:** ينتهي في آخر يوم لإنهاء الأهداف. الاختبار التكويني الثاني **يحدد المعلم موعده كما يشاء**؛ لا تقترح له موعداً.
+- إذا ذكر المعلم في المحادثة موعد أي اختبار تكويني، اكتبه في غلاف ذلك الاختبار؛ وإلا اترك خانة التاريخ كما هي في القالب.
+
 # ثامناً مكرر (2): توجيهات خاصة باختبارات مادة اللغة الإنجليزية (English Exams)
 
 ينطبق هذا القسم فقط عندما تكون المادة في الملفات المرفقة هي **اللغة الإنجليزية**، ولا يغيّر شيئاً في اختبارات المواد الأخرى. جميع التعليمات العامة السابقة (القالب، الخط وحجمه، الأرقام، الدرجات من 100، نموذج الإجابة) تبقى كما هي.
@@ -1001,6 +1034,39 @@ For all cycles (grades 1–12):
 - The same font sizes and "Slide size" rules: question 24 pt and options 22 pt on the printed page.
 - Delete the template's unused question slides, or add slides with the same design when needed.
 - **The last slide of each formative exam: the official answer key** on a single slide, with the same specifications as the end-of-semester answer key (section 9), showing a total of 20.
+
+# 8 (continued, 1). Linking the notes and formative exams to the academic calendar
+
+**Do not edit the plan itself:** do not change the objective dates written in it and do not add dates to it. Instead, build your own teaching timeline for the objectives from the academic calendar, and base the notes and the two formative exams on it.
+
+## Academic calendar 2026-2027 (Ministry of Education)
+
+| Semester | Students start | Holidays (not teaching days) | End-of-semester exams start | Last day to finish all objectives |
+|---|---|---|---|---|
+| First | 31 August 2026 | Mid-term break 12–16 October 2026 | 25 November 2026 | 18 November 2026 |
+| Second | 4 January 2027 | Eid al-Fitr 8–12 March 2027 | 22 March 2027 (final school assessments) | 15 March 2027 |
+| Third | 12 April 2027 | Eid al-Adha 15–18 May 2027, Hijri New Year 6 June 2027 | 16 June 2027 | 9 June 2027 |
+
+- School days are Monday to Friday.
+- Identify the semester from the attached plan and use its dates only.
+
+## The objectives timeline
+
+1. Spread the plan's objectives, in their order, across the semester's weeks, from the start of school up to the **last day to finish all objectives** in the table above, i.e. one week before the end-of-semester exams start.
+2. Give each objective a **start date and an end date** for teaching it, excluding holidays, and allot time according to the objective's size and number of lessons.
+3. Do not place any objective after the last day to finish the objectives.
+4. If today's date is already past the start of the semester, start the timeline from today and tell the teacher.
+
+## In the study notes
+
+- Add at the start of the notes a table titled "الجدول الزمني لتدريس الأهداف" (Objectives teaching timeline) with the columns: objective, related lessons, from date, to date.
+- Order the lessons in the notes by this timeline, and write under each objective or lesson heading its teaching period (from – to).
+
+## In the two formative exams
+
+- **First half of the objectives:** the timeline objectives that finish first. State the end date of the last of them; formative exam 1 comes after it, and the teacher sets its exact date.
+- **Second half of the objectives:** finishes on the last day to finish the objectives. **The teacher sets the date of formative exam 2 as they wish**; do not suggest one.
+- If the teacher gives the date of a formative exam in the chat, write it on that exam's cover; otherwise leave the date box as it is in the template.
 
 # 8 (continued, 2). Instructions for English-subject exams (English Exams)
 
@@ -1575,6 +1641,39 @@ I want 4 separate files delivered:
 - احذف شرائح الأسئلة الزائدة غير المستخدمة من القالب، أو أضف شرائح بنفس التصميم عند الحاجة.
 - **الشريحة الأخيرة في كل اختبار تكويني: نموذج الإجابة الرسمي** في شريحة واحدة، بنفس مواصفات نموذج إجابة اختبار نهاية الفصل (البند التاسع)، مع كتابة الدرجة الكلية 20.
 
+# ثامناً مكرر (1): ربط المذكرة والاختبارات التكوينية بالتقويم الأكاديمي
+
+**لا تعدّل الخطة نفسها:** لا تغيّر تواريخ الأهداف المكتوبة فيها ولا تضف إليها تواريخ. المطلوب هو أن تبني أنت جدولاً زمنياً لتدريس الأهداف حسب التقويم الأكاديمي، وتبني عليه المذكرة والاختباريْن التكوينيين.
+
+## مواعيد التقويم الأكاديمي 2026-2027 (وزارة التربية والتعليم)
+
+| الفصل | بداية الدراسة للطلبة | إجازات لا تُحسب أيام تدريس | بداية اختبارات نهاية الفصل | آخر يوم لإنهاء جميع الأهداف |
+|---|---|---|---|---|
+| الأول | 31 أغسطس 2026 | منتصف الفصل 12–16 أكتوبر 2026 | 25 نوفمبر 2026 | 18 نوفمبر 2026 |
+| الثاني | 4 يناير 2027 | عيد الفطر 8–12 مارس 2027 | 22 مارس 2027 (التقييمات المدرسية الختامية) | 15 مارس 2027 |
+| الثالث | 12 أبريل 2027 | عيد الأضحى 15–18 مايو 2027، ورأس السنة الهجرية 6 يونيو 2027 | 16 يونيو 2027 | 9 يونيو 2027 |
+
+- أيام الدراسة من الاثنين إلى الجمعة.
+- حدد الفصل الدراسي من الخطة المرفقة، واستخدم مواعيده فقط.
+
+## الجدول الزمني للأهداف
+
+1. وزّع أهداف الخطة بترتيبها الوارد فيها على أسابيع الفصل، من بداية الدراسة حتى **آخر يوم لإنهاء جميع الأهداف** في الجدول أعلاه، أي قبل بداية اختبارات نهاية الفصل بأسبوع.
+2. حدد لكل هدف **تاريخ بداية وتاريخ نهاية** لتدريسه، مع استبعاد الإجازات، وتوزيع الوقت حسب حجم الهدف وعدد دروسه.
+3. لا تضع أي هدف بعد آخر يوم لإنهاء الأهداف.
+4. إذا كان تاريخ اليوم قد تجاوز بداية الفصل، ابدأ الجدول من تاريخ اليوم، وأخبر المعلم بذلك.
+
+## في المذكرة التعليمية
+
+- أضف في أول المذكرة جدولاً بعنوان «الجدول الزمني لتدريس الأهداف» بالأعمدة: الهدف، الدروس المرتبطة به، من تاريخ، إلى تاريخ.
+- رتّب دروس المذكرة حسب هذا الجدول، واكتب تحت عنوان كل هدف أو درس فترة تدريسه (من – إلى).
+
+## في الاختبارين التكوينيين
+
+- **النصف الأول من الأهداف:** هو أهداف الجدول التي تنتهي أولاً. اذكر تاريخ انتهاء آخر هدف فيها، فالاختبار التكويني الأول يكون بعده، ويحدد المعلم موعده بالضبط.
+- **النصف الثاني من الأهداف:** ينتهي في آخر يوم لإنهاء الأهداف. الاختبار التكويني الثاني **يحدد المعلم موعده كما يشاء**؛ لا تقترح له موعداً.
+- إذا ذكر المعلم في المحادثة موعد أي اختبار تكويني، اكتبه في غلاف ذلك الاختبار؛ وإلا اترك خانة التاريخ كما هي في القالب.
+
 # ثامناً مكرر (2): توجيهات خاصة باختبارات مادة اللغة الإنجليزية (English Exams)
 
 ينطبق هذا القسم فقط عندما تكون المادة في الملفات المرفقة هي **اللغة الإنجليزية**، ولا يغيّر شيئاً في اختبارات المواد الأخرى. جميع التعليمات العامة السابقة (القالب، الخط وحجمه، الأرقام، الدرجات من 100، نموذج الإجابة) تبقى كما هي.
@@ -2134,6 +2233,39 @@ For all cycles (grades 1–12):
 - The same font sizes and "Slide size" rules: question 24 pt and options 22 pt on the printed page.
 - Delete the template's unused question slides, or add slides with the same design when needed.
 - **The last slide of each formative exam: the official answer key** on a single slide, with the same specifications as the end-of-semester answer key (section 9), showing a total of 20.
+
+# 8 (continued, 1). Linking the notes and formative exams to the academic calendar
+
+**Do not edit the plan itself:** do not change the objective dates written in it and do not add dates to it. Instead, build your own teaching timeline for the objectives from the academic calendar, and base the notes and the two formative exams on it.
+
+## Academic calendar 2026-2027 (Ministry of Education)
+
+| Semester | Students start | Holidays (not teaching days) | End-of-semester exams start | Last day to finish all objectives |
+|---|---|---|---|---|
+| First | 31 August 2026 | Mid-term break 12–16 October 2026 | 25 November 2026 | 18 November 2026 |
+| Second | 4 January 2027 | Eid al-Fitr 8–12 March 2027 | 22 March 2027 (final school assessments) | 15 March 2027 |
+| Third | 12 April 2027 | Eid al-Adha 15–18 May 2027, Hijri New Year 6 June 2027 | 16 June 2027 | 9 June 2027 |
+
+- School days are Monday to Friday.
+- Identify the semester from the attached plan and use its dates only.
+
+## The objectives timeline
+
+1. Spread the plan's objectives, in their order, across the semester's weeks, from the start of school up to the **last day to finish all objectives** in the table above, i.e. one week before the end-of-semester exams start.
+2. Give each objective a **start date and an end date** for teaching it, excluding holidays, and allot time according to the objective's size and number of lessons.
+3. Do not place any objective after the last day to finish the objectives.
+4. If today's date is already past the start of the semester, start the timeline from today and tell the teacher.
+
+## In the study notes
+
+- Add at the start of the notes a table titled "الجدول الزمني لتدريس الأهداف" (Objectives teaching timeline) with the columns: objective, related lessons, from date, to date.
+- Order the lessons in the notes by this timeline, and write under each objective or lesson heading its teaching period (from – to).
+
+## In the two formative exams
+
+- **First half of the objectives:** the timeline objectives that finish first. State the end date of the last of them; formative exam 1 comes after it, and the teacher sets its exact date.
+- **Second half of the objectives:** finishes on the last day to finish the objectives. **The teacher sets the date of formative exam 2 as they wish**; do not suggest one.
+- If the teacher gives the date of a formative exam in the chat, write it on that exam's cover; otherwise leave the date box as it is in the template.
 
 # 8 (continued, 2). Instructions for English-subject exams (English Exams)
 
