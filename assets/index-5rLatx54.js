@@ -393,6 +393,13 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 5. **عنوان الجزء في كل شريحة:** «الجزء: الموضوعي» لشرائح الاختيار من متعدد، و«الجزء: المقالي» لشرائح الأنواع الأخرى.
 6. **عبارة «لكل مفردة … درجات» في كل شريحة:** اكتب الدرجة الصحيحة لأسئلة تلك الشريحة وفق توزيعك. القيمة الموجودة في القالب (5 درجات) مثال فقط، ولا تصلح دائماً؛ فمثلاً في الحلقة الأولى 15 سؤالاً × 5 = 75 فقط. إذا اختلفت درجات الأسئلة داخل الشريحة الواحدة، اكتب درجة كل سؤال بجواره.
 7. تحقق في النهاية من أن مجموع درجات الأسئلة يساوي 75 للجزء الموضوعي و25 للجزء المقالي، وأن ذلك مطابق لجدول الدرجات في الغلاف ولنموذج الإجابة.
+8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في القالب.
+
+## الكتابة في الشريحة الأولى (الغلاف) — لجميع الاختبارات
+
+- أي نص تكتبه أو تعدّله في الشريحة الأولى (الغلاف) يكون **بمحاذاة الوسط**.
+- النصوص الموجودة في الغلاف التي لا تحتاج تعديلاً تبقى كما هي تماماً: لا تلمسها ولا تغيّر خطها أو حجمها أو لونها أو محاذاتها أو مكانها.
+- ينطبق هذا على جميع الاختبارات (نهاية الفصل والتكوينيين) ولجميع المواد.
 
 لا تنشئ اختباراً جديداً بتصميم مختلف، ولا تحول القالب إلى Word أو PDF باعتباره الملف الأصلي المطلوب.
 
@@ -432,6 +439,50 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - نفس أحجام الخط وقواعد «حجم الشريحة»: السؤال 24 نقطة والبدائل 22 نقطة على الورقة المطبوعة.
 - احذف شرائح الأسئلة الزائدة غير المستخدمة من القالب، أو أضف شرائح بنفس التصميم عند الحاجة.
 - **الشريحة الأخيرة في كل اختبار تكويني: نموذج الإجابة الرسمي** في شريحة واحدة، بنفس مواصفات نموذج إجابة اختبار نهاية الفصل (البند التاسع)، مع كتابة الدرجة الكلية 20.
+
+# ثامناً مكرر (2): توجيهات خاصة باختبارات مادة اللغة الإنجليزية (English Exams)
+
+ينطبق هذا القسم فقط عندما تكون المادة في الملفات المرفقة هي **اللغة الإنجليزية**، ولا يغيّر شيئاً في اختبارات المواد الأخرى. جميع التعليمات العامة السابقة (القالب، الخط وحجمه، الأرقام، الدرجات من 100، نموذج الإجابة) تبقى كما هي.
+
+- **المرجع الأساسي هو الخطة التربوية الفردية للطالب:** اختر المهارات والأسئلة منها فقط، ولا تُدرج في الاختبار أي مهارة لم تُستهدف أو لم تُدرَّس للطالب.
+- يتكوّن اختبار اللغة الإنجليزية من قسمين: **Reading** و**Writing**.
+- في هذه المادة تحل أنماط الأسئلة التالية محل قائمة أنواع الأسئلة العامة للحلقة.
+
+## Reading – القراءة والفهم
+
+- قطعة قراءة **قصيرة جداً** (Very Short Reading Passage) تناسب مستوى الطالب وأهدافه الفعلية في الخطة الفردية، ولا تستخدم نصوصاً طويلة.
+- كلمات مألوفة وجمل بسيطة ومباشرة.
+- أرفق صورة مناسبة للقطعة عندما يكون ذلك مفيداً للطالب.
+- نوّع أسئلة الفهم والاستيعاب (Reading Comprehension) من الأنواع التالية:
+  1. **Multiple Choice:** اختيار الإجابة الصحيحة.
+  2. **True or False:** تحديد صح أو خطأ.
+  3. **Matching:** توصيل الكلمة بالصورة أو المعنى.
+  4. **WH Questions:** الإجابة عن أسئلة قصيرة مثل What / Who / Where.
+  5. **Fill in the Blanks:** إكمال جمل من القطعة.
+  6. **Picture-Based Questions:** الإجابة عن أسئلة بالاعتماد على الصور.
+- لا يُشترط استخدام جميع الأنواع في اختبار واحد؛ اختر الأنسب لأهداف الطالب ومستواه.
+
+## Writing – الكتابة
+
+اجعل قسم الكتابة قائماً على أنشطة متنوعة تُختار وفق المهارات التي يستهدفها الطالب في خطته الفردية، مثل:
+
+1. **Tracing:** تتبع الحروف أو الكلمات المنقطة.
+2. **Copying:** نسخ الحروف أو الكلمات أو الجمل القصيرة.
+3. **Missing Letters:** كتابة الحروف الناقصة لإكمال الكلمات.
+4. **Complete the Word:** إكمال الكلمات باستخدام الحروف المناسبة.
+5. **Fill in the Blanks:** إكمال جمل بكلمات مناسبة.
+6. **Rearrange the Words:** ترتيب كلمات لتكوين جملة صحيحة.
+7. **Picture-Based Writing:** كتابة اسم الصورة أو جملة بسيطة عنها.
+8. **Sentence Writing:** تكوين وكتابة جملة قصيرة وبسيطة.
+
+- لا تجعل قسم الكتابة يعتمد بالكامل على كتابة جمل حرة؛ نوّع بين التتبع والنسخ والإكمال والترتيب والكتابة المستقلة حسب مستوى الطالب.
+
+## عام لاختبار اللغة الإنجليزية
+
+- استخدم صوراً تعليمية مناسبة عند الحاجة، خاصة في أسئلة المفردات والفهم والكتابة.
+- الدرجات: **Reading = 75** و**Writing = 25**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
+- عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في القالب.
+- نموذج الإجابة في الشريحة الأخيرة يذكر لكل سؤال قسمه (Reading أو Writing)، ولأسئلة الكتابة المفتوحة عناصر الإجابة المقبولة.
 
 # تاسعاً: إعداد نموذج الإجابة الرسمي
 
@@ -894,6 +945,13 @@ The school template contains sample values that must be changed (without changin
 5. **Part heading on each slide:** "الجزء: الموضوعي" (objective part) for multiple-choice slides and "الجزء: المقالي" (written part) for slides with the other types.
 6. **"لكل مفردة … درجات" (marks per item) on each slide:** write the correct mark for that slide's questions according to your distribution. The value in the template (5 marks) is only an example and does not always fit; for example, in Cycle 1, 15 questions × 5 = only 75. If questions on one slide carry different marks, write each question's mark next to it.
 7. Finally, check that the question marks add up to 75 for the objective part and 25 for the written part, matching the marks table on the cover and the answer key.
+8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template.
+
+## Writing on the first slide (cover) — all exams
+
+- Any text you write or edit on the first slide (the cover) is **centre-aligned**.
+- Cover text that does not need changing stays exactly as it is: do not touch it or change its font, size, colour, alignment or position.
+- This applies to every exam (end-of-semester and both formative exams) and every subject.
 
 Do not create a new exam with a different design, and do not convert the template to Word or PDF as the required original file.
 
@@ -933,6 +991,50 @@ For all cycles (grades 1–12):
 - The same font sizes and "Slide size" rules: question 24 pt and options 22 pt on the printed page.
 - Delete the template's unused question slides, or add slides with the same design when needed.
 - **The last slide of each formative exam: the official answer key** on a single slide, with the same specifications as the end-of-semester answer key (section 9), showing a total of 20.
+
+# 8 (continued, 2). Instructions for English-subject exams (English Exams)
+
+This section applies only when the subject in the attached files is **English**; it changes nothing in exams for other subjects. All the general instructions above (template, font and size, numerals, marks out of 100, answer key) stay as they are.
+
+- **The student's individual education plan is the main reference:** choose skills and questions only from it, and include no skill in the exam that was not targeted or taught to the student.
+- The English exam has two sections: **Reading** and **Writing**.
+- For this subject, the question patterns below replace the general list of question types for the cycle.
+
+## Reading – reading and comprehension
+
+- A **very short** reading passage suited to the student's level and actual objectives in the individual plan; do not use long texts.
+- Familiar words and simple, direct sentences.
+- Attach a suitable picture for the passage when it helps the student.
+- Vary the reading comprehension questions from these types:
+  1. **Multiple Choice:** choose the correct answer.
+  2. **True or False:** decide true or false.
+  3. **Matching:** match the word to the picture or meaning.
+  4. **WH Questions:** answer short questions such as What / Who / Where.
+  5. **Fill in the Blanks:** complete sentences from the passage.
+  6. **Picture-Based Questions:** answer questions using pictures.
+- Not every type has to appear in one exam; choose what best fits the student's objectives and level.
+
+## Writing
+
+Build the writing section on varied activities chosen according to the skills targeted in the student's individual plan, such as:
+
+1. **Tracing:** trace dotted letters or words.
+2. **Copying:** copy letters, words or short sentences.
+3. **Missing Letters:** write the missing letters to complete words.
+4. **Complete the Word:** complete words with the right letters.
+5. **Fill in the Blanks:** complete sentences with suitable words.
+6. **Rearrange the Words:** put words in order to make a correct sentence.
+7. **Picture-Based Writing:** write the name of a picture or a simple sentence about it.
+8. **Sentence Writing:** make and write a short, simple sentence.
+
+- Do not base the writing section entirely on free sentence writing; vary tracing, copying, completing, rearranging and independent writing according to the student's level.
+
+## General for the English exam
+
+- Use suitable educational pictures when needed, especially in vocabulary, comprehension and writing questions.
+- Marks: **Reading = 75** and **Writing = 25**, total 100, shown in the cover marks table as Reading and Writing.
+- Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template.
+- The answer key on the last slide states each question's section (Reading or Writing) and, for open writing questions, the acceptable answer elements.
 
 # 9. Preparing the official answer key
 
@@ -1407,6 +1509,13 @@ I want 4 separate files delivered:
 5. **عنوان الجزء في كل شريحة:** «الجزء: الموضوعي» لشرائح الاختيار من متعدد، و«الجزء: المقالي» لشرائح الأنواع الأخرى.
 6. **عبارة «لكل مفردة … درجات» في كل شريحة:** اكتب الدرجة الصحيحة لأسئلة تلك الشريحة وفق توزيعك. القيمة الموجودة في القالب (5 درجات) مثال فقط، ولا تصلح دائماً؛ فمثلاً في الحلقة الأولى 15 سؤالاً × 5 = 75 فقط. إذا اختلفت درجات الأسئلة داخل الشريحة الواحدة، اكتب درجة كل سؤال بجواره.
 7. تحقق في النهاية من أن مجموع درجات الأسئلة يساوي 75 للجزء الموضوعي و25 للجزء المقالي، وأن ذلك مطابق لجدول الدرجات في الغلاف ولنموذج الإجابة.
+8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في القالب.
+
+## الكتابة في الشريحة الأولى (الغلاف) — لجميع الاختبارات
+
+- أي نص تكتبه أو تعدّله في الشريحة الأولى (الغلاف) يكون **بمحاذاة الوسط**.
+- النصوص الموجودة في الغلاف التي لا تحتاج تعديلاً تبقى كما هي تماماً: لا تلمسها ولا تغيّر خطها أو حجمها أو لونها أو محاذاتها أو مكانها.
+- ينطبق هذا على جميع الاختبارات (نهاية الفصل والتكوينيين) ولجميع المواد.
 
 لا تنشئ اختباراً جديداً بتصميم مختلف، ولا تحول القالب إلى Word أو PDF باعتباره الملف الأصلي المطلوب.
 
@@ -1446,6 +1555,50 @@ I want 4 separate files delivered:
 - نفس أحجام الخط وقواعد «حجم الشريحة»: السؤال 24 نقطة والبدائل 22 نقطة على الورقة المطبوعة.
 - احذف شرائح الأسئلة الزائدة غير المستخدمة من القالب، أو أضف شرائح بنفس التصميم عند الحاجة.
 - **الشريحة الأخيرة في كل اختبار تكويني: نموذج الإجابة الرسمي** في شريحة واحدة، بنفس مواصفات نموذج إجابة اختبار نهاية الفصل (البند التاسع)، مع كتابة الدرجة الكلية 20.
+
+# ثامناً مكرر (2): توجيهات خاصة باختبارات مادة اللغة الإنجليزية (English Exams)
+
+ينطبق هذا القسم فقط عندما تكون المادة في الملفات المرفقة هي **اللغة الإنجليزية**، ولا يغيّر شيئاً في اختبارات المواد الأخرى. جميع التعليمات العامة السابقة (القالب، الخط وحجمه، الأرقام، الدرجات من 100، نموذج الإجابة) تبقى كما هي.
+
+- **المرجع الأساسي هو الخطة التربوية الفردية للطالب:** اختر المهارات والأسئلة منها فقط، ولا تُدرج في الاختبار أي مهارة لم تُستهدف أو لم تُدرَّس للطالب.
+- يتكوّن اختبار اللغة الإنجليزية من قسمين: **Reading** و**Writing**.
+- في هذه المادة تحل أنماط الأسئلة التالية محل قائمة أنواع الأسئلة العامة للحلقة.
+
+## Reading – القراءة والفهم
+
+- قطعة قراءة **قصيرة جداً** (Very Short Reading Passage) تناسب مستوى الطالب وأهدافه الفعلية في الخطة الفردية، ولا تستخدم نصوصاً طويلة.
+- كلمات مألوفة وجمل بسيطة ومباشرة.
+- أرفق صورة مناسبة للقطعة عندما يكون ذلك مفيداً للطالب.
+- نوّع أسئلة الفهم والاستيعاب (Reading Comprehension) من الأنواع التالية:
+  1. **Multiple Choice:** اختيار الإجابة الصحيحة.
+  2. **True or False:** تحديد صح أو خطأ.
+  3. **Matching:** توصيل الكلمة بالصورة أو المعنى.
+  4. **WH Questions:** الإجابة عن أسئلة قصيرة مثل What / Who / Where.
+  5. **Fill in the Blanks:** إكمال جمل من القطعة.
+  6. **Picture-Based Questions:** الإجابة عن أسئلة بالاعتماد على الصور.
+- لا يُشترط استخدام جميع الأنواع في اختبار واحد؛ اختر الأنسب لأهداف الطالب ومستواه.
+
+## Writing – الكتابة
+
+اجعل قسم الكتابة قائماً على أنشطة متنوعة تُختار وفق المهارات التي يستهدفها الطالب في خطته الفردية، مثل:
+
+1. **Tracing:** تتبع الحروف أو الكلمات المنقطة.
+2. **Copying:** نسخ الحروف أو الكلمات أو الجمل القصيرة.
+3. **Missing Letters:** كتابة الحروف الناقصة لإكمال الكلمات.
+4. **Complete the Word:** إكمال الكلمات باستخدام الحروف المناسبة.
+5. **Fill in the Blanks:** إكمال جمل بكلمات مناسبة.
+6. **Rearrange the Words:** ترتيب كلمات لتكوين جملة صحيحة.
+7. **Picture-Based Writing:** كتابة اسم الصورة أو جملة بسيطة عنها.
+8. **Sentence Writing:** تكوين وكتابة جملة قصيرة وبسيطة.
+
+- لا تجعل قسم الكتابة يعتمد بالكامل على كتابة جمل حرة؛ نوّع بين التتبع والنسخ والإكمال والترتيب والكتابة المستقلة حسب مستوى الطالب.
+
+## عام لاختبار اللغة الإنجليزية
+
+- استخدم صوراً تعليمية مناسبة عند الحاجة، خاصة في أسئلة المفردات والفهم والكتابة.
+- الدرجات: **Reading = 75** و**Writing = 25**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
+- عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في القالب.
+- نموذج الإجابة في الشريحة الأخيرة يذكر لكل سؤال قسمه (Reading أو Writing)، ولأسئلة الكتابة المفتوحة عناصر الإجابة المقبولة.
 
 # تاسعاً: إعداد نموذج الإجابة الرسمي
 
@@ -1907,6 +2060,13 @@ The school template contains sample values that must be changed (without changin
 5. **Part heading on each slide:** "الجزء: الموضوعي" (objective part) for multiple-choice slides and "الجزء: المقالي" (written part) for slides with the other types.
 6. **"لكل مفردة … درجات" (marks per item) on each slide:** write the correct mark for that slide's questions according to your distribution. The value in the template (5 marks) is only an example and does not always fit; for example, in Cycle 1, 15 questions × 5 = only 75. If questions on one slide carry different marks, write each question's mark next to it.
 7. Finally, check that the question marks add up to 75 for the objective part and 25 for the written part, matching the marks table on the cover and the answer key.
+8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template.
+
+## Writing on the first slide (cover) — all exams
+
+- Any text you write or edit on the first slide (the cover) is **centre-aligned**.
+- Cover text that does not need changing stays exactly as it is: do not touch it or change its font, size, colour, alignment or position.
+- This applies to every exam (end-of-semester and both formative exams) and every subject.
 
 Do not create a new exam with a different design, and do not convert the template to Word or PDF as the required original file.
 
@@ -1946,6 +2106,50 @@ For all cycles (grades 1–12):
 - The same font sizes and "Slide size" rules: question 24 pt and options 22 pt on the printed page.
 - Delete the template's unused question slides, or add slides with the same design when needed.
 - **The last slide of each formative exam: the official answer key** on a single slide, with the same specifications as the end-of-semester answer key (section 9), showing a total of 20.
+
+# 8 (continued, 2). Instructions for English-subject exams (English Exams)
+
+This section applies only when the subject in the attached files is **English**; it changes nothing in exams for other subjects. All the general instructions above (template, font and size, numerals, marks out of 100, answer key) stay as they are.
+
+- **The student's individual education plan is the main reference:** choose skills and questions only from it, and include no skill in the exam that was not targeted or taught to the student.
+- The English exam has two sections: **Reading** and **Writing**.
+- For this subject, the question patterns below replace the general list of question types for the cycle.
+
+## Reading – reading and comprehension
+
+- A **very short** reading passage suited to the student's level and actual objectives in the individual plan; do not use long texts.
+- Familiar words and simple, direct sentences.
+- Attach a suitable picture for the passage when it helps the student.
+- Vary the reading comprehension questions from these types:
+  1. **Multiple Choice:** choose the correct answer.
+  2. **True or False:** decide true or false.
+  3. **Matching:** match the word to the picture or meaning.
+  4. **WH Questions:** answer short questions such as What / Who / Where.
+  5. **Fill in the Blanks:** complete sentences from the passage.
+  6. **Picture-Based Questions:** answer questions using pictures.
+- Not every type has to appear in one exam; choose what best fits the student's objectives and level.
+
+## Writing
+
+Build the writing section on varied activities chosen according to the skills targeted in the student's individual plan, such as:
+
+1. **Tracing:** trace dotted letters or words.
+2. **Copying:** copy letters, words or short sentences.
+3. **Missing Letters:** write the missing letters to complete words.
+4. **Complete the Word:** complete words with the right letters.
+5. **Fill in the Blanks:** complete sentences with suitable words.
+6. **Rearrange the Words:** put words in order to make a correct sentence.
+7. **Picture-Based Writing:** write the name of a picture or a simple sentence about it.
+8. **Sentence Writing:** make and write a short, simple sentence.
+
+- Do not base the writing section entirely on free sentence writing; vary tracing, copying, completing, rearranging and independent writing according to the student's level.
+
+## General for the English exam
+
+- Use suitable educational pictures when needed, especially in vocabulary, comprehension and writing questions.
+- Marks: **Reading = 75** and **Writing = 25**, total 100, shown in the cover marks table as Reading and Writing.
+- Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template.
+- The answer key on the last slide states each question's section (Reading or Writing) and, for open writing questions, the acceptable answer elements.
 
 # 9. Preparing the official answer key
 
