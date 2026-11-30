@@ -429,6 +429,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - لا توجد أنواع أسئلة أخرى في الاختبارين التكوينيين (لا توصيل ولا ملء فراغ ولا إجابة قصيرة)، ولا تنطبق عليهما نسبة 75% الخاصة باختبار نهاية الفصل.
 - تنطبق جميع ضوابط صياغة الأسئلة والأرقام الإنجليزية.
 - وزّع الإجابات الصحيحة على البدائل الأربعة بشكل متوازن، ولا تجعلها نمطاً متكرراً.
+- **استثناء مادة اللغة الإنجليزية:** الاختباران التكوينيان في اللغة الإنجليزية يتكونان من **Reading** و**Writing** وفق قسم «توجيهات خاصة باختبارات مادة اللغة الإنجليزية» أدناه، وليس من الاختيار من متعدد فقط (التفاصيل في ذلك القسم).
 
 ## الملف والقالب
 
@@ -483,6 +484,14 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - الدرجات: **Reading = 75** و**Writing = 25**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
 - عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في القالب.
 - نموذج الإجابة في الشريحة الأخيرة يذكر لكل سؤال قسمه (Reading أو Writing)، ولأسئلة الكتابة المفتوحة عناصر الإجابة المقبولة.
+
+## الاختباران التكوينيان في اللغة الإنجليزية
+
+- يتكون كل منهما أيضاً من **Reading** و**Writing** بنفس الأنماط أعلاه، مع قطعة قراءة قصيرة جداً خاصة بكل اختبار.
+- الاختبار التكويني الأول يغطي النصف الأول من خطة الطالب، والثاني يغطي النصف الثاني.
+- **20 سؤالاً أو مفردة، من 20 درجة**، لكل مفردة درجة واحدة: **Reading = 15** و**Writing = 5**.
+- جدول الدرجات في الغلاف: Reading 15، Writing 5، والمجموع 20، وعناوين الشرائح Reading وWriting.
+- قاعدة «20 سؤال اختيار من متعدد بأربعة بدائل» الخاصة بالاختبارين التكوينيين لا تنطبق على اللغة الإنجليزية.
 
 # تاسعاً: إعداد نموذج الإجابة الرسمي
 
@@ -981,6 +990,7 @@ For all cycles (grades 1–12):
 - There are no other question types in the formative exams (no matching, fill in the blank or short answer), and the end-of-semester 75% rule does not apply to them.
 - All the question-writing rules and English numerals apply.
 - Spread the correct answers evenly across the four options and do not make them follow a pattern.
+- **Exception for English:** the English formative exams are made of **Reading** and **Writing** following the "Instructions for English-subject exams" section below, not multiple choice only (details in that section).
 
 ## File and template
 
@@ -1035,6 +1045,14 @@ Build the writing section on varied activities chosen according to the skills ta
 - Marks: **Reading = 75** and **Writing = 25**, total 100, shown in the cover marks table as Reading and Writing.
 - Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template.
 - The answer key on the last slide states each question's section (Reading or Writing) and, for open writing questions, the acceptable answer elements.
+
+## English formative exams
+
+- Each one is also made of **Reading** and **Writing** with the same patterns above, with its own very short reading passage.
+- Formative exam 1 covers the first half of the student's plan, and formative exam 2 the second half.
+- **20 questions or items, out of 20 marks**, one mark per item: **Reading = 15** and **Writing = 5**.
+- Marks table on the cover: Reading 15, Writing 5, total 20; slide headings Reading and Writing.
+- The "20 multiple-choice questions with four options" rule for formative exams does not apply to English.
 
 # 9. Preparing the official answer key
 
@@ -1545,6 +1563,7 @@ I want 4 separate files delivered:
 - لا توجد أنواع أسئلة أخرى في الاختبارين التكوينيين (لا توصيل ولا ملء فراغ ولا إجابة قصيرة)، ولا تنطبق عليهما نسبة 75% الخاصة باختبار نهاية الفصل.
 - تنطبق جميع ضوابط صياغة الأسئلة والأرقام الإنجليزية.
 - وزّع الإجابات الصحيحة على البدائل الأربعة بشكل متوازن، ولا تجعلها نمطاً متكرراً.
+- **استثناء مادة اللغة الإنجليزية:** الاختباران التكوينيان في اللغة الإنجليزية يتكونان من **Reading** و**Writing** وفق قسم «توجيهات خاصة باختبارات مادة اللغة الإنجليزية» أدناه، وليس من الاختيار من متعدد فقط (التفاصيل في ذلك القسم).
 
 ## الملف والقالب
 
@@ -1599,6 +1618,14 @@ I want 4 separate files delivered:
 - الدرجات: **Reading = 75** و**Writing = 25**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
 - عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في القالب.
 - نموذج الإجابة في الشريحة الأخيرة يذكر لكل سؤال قسمه (Reading أو Writing)، ولأسئلة الكتابة المفتوحة عناصر الإجابة المقبولة.
+
+## الاختباران التكوينيان في اللغة الإنجليزية
+
+- يتكون كل منهما أيضاً من **Reading** و**Writing** بنفس الأنماط أعلاه، مع قطعة قراءة قصيرة جداً خاصة بكل اختبار.
+- الاختبار التكويني الأول يغطي النصف الأول من خطة الطالب، والثاني يغطي النصف الثاني.
+- **20 سؤالاً أو مفردة، من 20 درجة**، لكل مفردة درجة واحدة: **Reading = 15** و**Writing = 5**.
+- جدول الدرجات في الغلاف: Reading 15، Writing 5، والمجموع 20، وعناوين الشرائح Reading وWriting.
+- قاعدة «20 سؤال اختيار من متعدد بأربعة بدائل» الخاصة بالاختبارين التكوينيين لا تنطبق على اللغة الإنجليزية.
 
 # تاسعاً: إعداد نموذج الإجابة الرسمي
 
@@ -2096,6 +2123,7 @@ For all cycles (grades 1–12):
 - There are no other question types in the formative exams (no matching, fill in the blank or short answer), and the end-of-semester 75% rule does not apply to them.
 - All the question-writing rules and English numerals apply.
 - Spread the correct answers evenly across the four options and do not make them follow a pattern.
+- **Exception for English:** the English formative exams are made of **Reading** and **Writing** following the "Instructions for English-subject exams" section below, not multiple choice only (details in that section).
 
 ## File and template
 
@@ -2150,6 +2178,14 @@ Build the writing section on varied activities chosen according to the skills ta
 - Marks: **Reading = 75** and **Writing = 25**, total 100, shown in the cover marks table as Reading and Writing.
 - Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template.
 - The answer key on the last slide states each question's section (Reading or Writing) and, for open writing questions, the acceptable answer elements.
+
+## English formative exams
+
+- Each one is also made of **Reading** and **Writing** with the same patterns above, with its own very short reading passage.
+- Formative exam 1 covers the first half of the student's plan, and formative exam 2 the second half.
+- **20 questions or items, out of 20 marks**, one mark per item: **Reading = 15** and **Writing = 5**.
+- Marks table on the cover: Reading 15, Writing 5, total 20; slide headings Reading and Writing.
+- The "20 multiple-choice questions with four options" rule for formative exams does not apply to English.
 
 # 9. Preparing the official answer key
 
