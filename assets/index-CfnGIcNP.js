@@ -105,6 +105,20 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 
 ---
 
+# حالة خاصة: إذا كانت الخطة التربوية الفردية للعام الدراسي كاملاً
+
+**هذا القسم لا ينطبق إلا إذا كانت الخطة المرفقة تغطي الفصول الدراسية الثلاثة.** إذا كانت الخطة لفصل دراسي واحد، فتجاهل هذا القسم كاملاً واتبع التعليمات التالية كما هي.
+
+إذا كانت الخطة للعام كاملاً:
+
+1. **الفصول المنتهية لا تُعدّ لها متطلبات:** لا تُعِدّ متطلبات أي فصل بدأت اختبارات نهايته. في العام الدراسي 2026-2027 **الفصل الدراسي الأول منتهٍ**، فابدأ مباشرة من **الفصل الدراسي الثاني** ثم الثالث، وأخبر المعلم في بداية ردك بالفصول التي ستُعدّها ولماذا تخطيت الأول.
+2. **كل فصل على حدة:** لكل فصل متبقٍ أعِدّ مجموعة مستقلة كاملة كما لو كانت خطة فصلية: مذكرة تعليمية خاصة بالفصل، واختبار نهاية الفصل، والاختبار التكويني الأول، والاختبار التكويني الثاني، وفي آخر كل اختبار نموذج إجابته. استخدم أهداف ذلك الفصل فقط ومواعيده في التقويم الأكاديمي، وطبّق عليه جميع التعليمات التالية كما هي.
+3. **فصلاً بعد فصل:** سلّم ملفات الفصل الأول المتبقي فقط، ثم اكتب: «انتهيت من الفصل الدراسي … اكتب (أكمل) لأبدأ الفصل الدراسي التالي». لا تبدأ الفصل التالي قبل أن يكتب المعلم «أكمل».
+4. **أسماء الملفات:** اجعل اسم كل ملف يدل على المادة والصف والفصل، مثل: «مذكرة الرياضيات – الصف السابع – الفصل الثاني».
+5. إذا لم يكن واضحاً هل الخطة لفصل واحد أم للعام كاملاً، اسأل المعلم قبل البدء.
+
+---
+
 # أولاً: دراسة وتحليل المرفقات
 
 قبل البدء في إعداد الملفات:
@@ -699,6 +713,20 @@ Your task is to study the three files carefully, then prepare study notes, an en
 
 ---
 
+# Special case: if the individual education plan covers the whole school year
+
+**This section applies only if the attached plan covers all three semesters.** If the plan is for one semester, ignore this whole section and follow the instructions below as they are.
+
+If the plan is for the whole year:
+
+1. **No requirements for finished semesters:** do not prepare requirements for any semester whose end-of-semester exams have started. In the 2026-2027 school year **the first semester is over**, so start directly with the **second semester** and then the third, and tell the teacher at the start of your reply which semesters you will prepare and why you skipped the first.
+2. **Each semester on its own:** for each remaining semester prepare a complete, separate set as if it were a semester plan: study notes for that semester, the end-of-semester exam, formative exam 1 and formative exam 2, each exam ending with its answer key. Use only that semester's objectives and its dates in the academic calendar, and apply all the instructions below to it as they are.
+3. **One semester at a time:** deliver only the files of the first remaining semester, then write: "I have finished semester … Type (Continue) to start the next semester." Do not start the next semester before the teacher types "Continue".
+4. **File names:** name each file by subject, grade and semester, for example: "Mathematics notes – Grade 7 – Semester 2".
+5. If it is not clear whether the plan is for one semester or the whole year, ask the teacher before starting.
+
+---
+
 # 1. Studying and analysing the attachments
 
 Before you start preparing the files:
@@ -1281,6 +1309,7 @@ I want 4 separate files delivered:
 `)},qn=()=>Kn(Wn()),Jn=()=>{let e=Gn();return e?`<p class="xs mut">${m(`آخر تحديث للأمر: `,`Prompt last updated: `)}${_(e.at)} — ${h(e.by)}</p>`:``},Yn=()=>`<div class="row">${G(`promptCopy`,m(`نسخ الأمر`,`Copy prompt`),{cls:`p`,ic:`copy`})}${G(`promptDl`,m(`تنزيل الأمر كملف`,`Download as a file`),{ic:`dl`})}</div>`,Xn=()=>{let e=[[`blue`,`file`,m(`الخطة التربوية الفردية`,`Individual Education Plan (IEP)`),m(`خطة الطالب للفصل الدراسي: الأهداف والمهارات المطلوب تدريسها وقياسها.`,`The student’s plan for the semester: the objectives and skills to teach and assess.`),``],[`green`,`book`,m(`كتاب المادة`,`Subject textbook`),m(`كتاب المادة للفصل الحالي، وهو المرجع لمحتوى المذكرة وأسئلة الاختبار.`,`The current semester’s textbook, the reference for the notes and the exam questions.`),``],[`amber`,`up`,m(`قالب الاختبار المعتمد`,`Approved exam template`),m(`ملف PowerPoint من «القوالب المعتمدة» في المنصة، يُستخدم كما هو دون تغيير تصميمه.`,`The PowerPoint file from “Approved templates” on the platform, used as it is without changing its design.`),G(`go`,m(`فتح القوالب المعتمدة`,`Open approved templates`),{cls:`s`,ic:`dl`,d:{view:`templates`}})]];return`<div class="card col" style="gap:10px"><h2>${m(`أرفق هذه الملفات الثلاثة مع الأمر في محادثة Claude`,`Attach these three files with the prompt in the Claude chat`)}</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px">${e.map(([e,t,n,r,i],a)=>`<div class="col" style="gap:6px;background:var(--${e}-b);color:var(--ink);border-radius:12px;padding:14px;border-inline-start:5px solid var(--${e})"><div class="row" style="gap:8px;color:var(--${e})"><span class="b" style="font-size:1.4rem">${a+1}</span>${D(t)}<span class="b" style="font-size:1.05rem">${n}</span></div><span class="sm">${r}</span>${i}</div>`).join(``)}</div>
   <p class="sm" style="background:var(--soft);border-radius:10px;padding:10px 12px;margin:0">${D(`print`)} <span class="b">${m(`عند طباعة الاختبار:`,`When printing the exam:`)}</span> ${m(`اختر «شرائح بملء الصفحة» وفعّل «ملاءمة للورق»، ولا تطبع أكثر من شريحة في الورقة، حتى يبقى خط السؤال 24 والبدائل 22.`,`choose “Full Page Slides” and turn on “Scale to Fit Paper”, and never print more than one slide per sheet, so questions stay 24 pt and options 22 pt.`)}</p>
+  <p class="xs mut">${m(`إذا كانت الخطة التربوية الفردية للعام كاملاً، يُعدّ Claude متطلبات الفصول المتبقية فقط، فصلاً بعد فصل.`,`If the individual education plan covers the whole year, Claude prepares only the remaining semesters, one semester at a time.`)}</p>
   <p class="xs mut">${m(`لا تكتب اسم الطالب أو بياناته الشخصية داخل محادثة Claude.`,`Do not type the student’s name or personal details in the Claude chat.`)}</p></div>`};B.t.prompt=()=>{let e=Wn();return`${K(`أمر متطلبات منصة دعم`,`Daam Requirements Prompt`,m(`انسخ الأمر والصقه في محادثة جديدة مع Claude، وأرفق معه الملفات الثلاثة التالية. سيُعدّ لك Claude المذكرة التعليمية واختبار نهاية الفصل والاختبارين التكوينيين الأول والثاني، وفي آخر كل اختبار نموذج إجابته.`,`Copy the prompt into a new chat with Claude and attach the three files below. Claude will prepare the study notes, the end-of-semester exam and formative exams 1 and 2, each exam ending with its answer key.`))}
   ${Xn()}
   <div class="row sp"><div class="row"><span class="sm mut">${m(`لغة الأمر:`,`Prompt language:`)}</span>${[[`ar`,`العربية`],[`en`,`English`]].map(([t,n])=>`<button class="chk ${e===t?`on`:``}" data-act="setv" data-k="plang" data-val="${t}">${n}</button>`).join(``)}</div>${Yn()}</div>
@@ -1302,6 +1331,20 @@ I want 4 separate files delivered:
 3. **قالب الاختبار المعتمد:** وهو قالب رسمي بصيغة PowerPoint، ويجب استخدامه كما هو دون تغيير تصميمه أو تنسيقه.
 
 مهمتك هي دراسة الملفات الثلاثة بعناية، ثم إعداد مذكرة تعليمية واختبار نهاية الفصل الدراسي وتدريبات تحاكي الاختبار، والاختبار التكويني الأول والاختبار التكويني الثاني، مع الالتزام الكامل بالتعليمات التالية.
+
+---
+
+# حالة خاصة: إذا كانت الخطة التربوية الفردية للعام الدراسي كاملاً
+
+**هذا القسم لا ينطبق إلا إذا كانت الخطة المرفقة تغطي الفصول الدراسية الثلاثة.** إذا كانت الخطة لفصل دراسي واحد، فتجاهل هذا القسم كاملاً واتبع التعليمات التالية كما هي.
+
+إذا كانت الخطة للعام كاملاً:
+
+1. **الفصول المنتهية لا تُعدّ لها متطلبات:** لا تُعِدّ متطلبات أي فصل بدأت اختبارات نهايته. في العام الدراسي 2026-2027 **الفصل الدراسي الأول منتهٍ**، فابدأ مباشرة من **الفصل الدراسي الثاني** ثم الثالث، وأخبر المعلم في بداية ردك بالفصول التي ستُعدّها ولماذا تخطيت الأول.
+2. **كل فصل على حدة:** لكل فصل متبقٍ أعِدّ مجموعة مستقلة كاملة كما لو كانت خطة فصلية: مذكرة تعليمية خاصة بالفصل، واختبار نهاية الفصل، والاختبار التكويني الأول، والاختبار التكويني الثاني، وفي آخر كل اختبار نموذج إجابته. استخدم أهداف ذلك الفصل فقط ومواعيده في التقويم الأكاديمي، وطبّق عليه جميع التعليمات التالية كما هي.
+3. **فصلاً بعد فصل:** سلّم ملفات الفصل الأول المتبقي فقط، ثم اكتب: «انتهيت من الفصل الدراسي … اكتب (أكمل) لأبدأ الفصل الدراسي التالي». لا تبدأ الفصل التالي قبل أن يكتب المعلم «أكمل».
+4. **أسماء الملفات:** اجعل اسم كل ملف يدل على المادة والصف والفصل، مثل: «مذكرة الرياضيات – الصف السابع – الفصل الثاني».
+5. إذا لم يكن واضحاً هل الخطة لفصل واحد أم للعام كاملاً، اسأل المعلم قبل البدء.
 
 ---
 
@@ -1895,6 +1938,20 @@ I will attach 3 core files:
 3. **The approved exam template:** an official PowerPoint template that must be used as it is, without changing its design or formatting.
 
 Your task is to study the three files carefully, then prepare study notes, an end-of-semester exam, practice exercises that simulate the exam, and formative exam 1 and formative exam 2, in full compliance with the following instructions.
+
+---
+
+# Special case: if the individual education plan covers the whole school year
+
+**This section applies only if the attached plan covers all three semesters.** If the plan is for one semester, ignore this whole section and follow the instructions below as they are.
+
+If the plan is for the whole year:
+
+1. **No requirements for finished semesters:** do not prepare requirements for any semester whose end-of-semester exams have started. In the 2026-2027 school year **the first semester is over**, so start directly with the **second semester** and then the third, and tell the teacher at the start of your reply which semesters you will prepare and why you skipped the first.
+2. **Each semester on its own:** for each remaining semester prepare a complete, separate set as if it were a semester plan: study notes for that semester, the end-of-semester exam, formative exam 1 and formative exam 2, each exam ending with its answer key. Use only that semester's objectives and its dates in the academic calendar, and apply all the instructions below to it as they are.
+3. **One semester at a time:** deliver only the files of the first remaining semester, then write: "I have finished semester … Type (Continue) to start the next semester." Do not start the next semester before the teacher types "Continue".
+4. **File names:** name each file by subject, grade and semester, for example: "Mathematics notes – Grade 7 – Semester 2".
+5. If it is not clear whether the plan is for one semester or the whole year, ask the teacher before starting.
 
 ---
 
