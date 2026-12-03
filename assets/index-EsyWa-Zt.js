@@ -462,12 +462,12 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 
 | الحلقة | عدد الأسئلة في كل اختبار تكويني | عدد البدائل | الدرجة |
 |---|---:|---:|---:|
-| الحلقة الأولى (الصفوف 1–4) | 15 | 3 | 15 |
+| الحلقة الأولى (الصفوف 1–4) | 15 | 3 | 20 |
 | الحلقة الثانية (الصفوف 5–8) | 20 | 4 | 20 |
 | الحلقة الثالثة (الصفوف 9–12) | 20 | 4 | 20 |
 
 - **نوع الأسئلة: اختيار من متعدد فقط**، وبديل واحد صحيح في كل سؤال.
-- لكل سؤال درجة واحدة.
+- **الدرجات:** في الحلقتين الثانية والثالثة لكل سؤال درجة واحدة. في الحلقة الأولى: **10 أسئلة بدرجة واحدة، و5 أسئلة أصعب بدرجتين**، والمجموع 20؛ واكتب درجة كل سؤال بجواره.
 - لا توجد أنواع أسئلة أخرى في الاختبارين التكوينيين (لا توصيل ولا ملء فراغ ولا إجابة قصيرة)، ولا تنطبق عليهما نسبة 75% الخاصة باختبار نهاية الفصل.
 - تنطبق جميع ضوابط صياغة الأسئلة والأرقام الإنجليزية.
 - وزّع الإجابات الصحيحة على البدائل بشكل متوازن، ولا تجعلها نمطاً متكرراً.
@@ -477,8 +477,8 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 
 - كل اختبار تكويني في ملف PowerPoint مستقل، على نسخة من **قالب الاختبار المعتمد نفسه**.
 - غيّر عنوان الغلاف إلى «الاختبار التكويني الأول» أو «الاختبار التكويني الثاني»، وعدّل الفصل الدراسي والعام والمادة والصف.
-- جدول الدرجات في الغلاف: الجزء الموضوعي = الدرجة الكلية للاختبار (15 أو 20)، والجزء المقالي «—» (لا يوجد)، والمجموع = الدرجة الكلية.
-- عنوان الجزء في كل شريحة: «الجزء: الموضوعي»، وعبارة «لكل مفردة درجة واحدة».
+- جدول الدرجات في الغلاف: الجزء الموضوعي 20، والجزء المقالي «—» (لا يوجد)، والمجموع 20.
+- عنوان الجزء في كل شريحة: «الجزء: الموضوعي»، وعبارة «لكل مفردة درجة واحدة» (وفي الحلقة الأولى: اكتب درجة أسئلة الشريحة كما هي، أو درجة كل سؤال بجواره إذا اختلفت).
 - نفس أحجام الخط وقواعد «حجم الشريحة»: السؤال 24 نقطة والبدائل 22 نقطة على الورقة المطبوعة.
 - احذف شرائح الأسئلة الزائدة غير المستخدمة من القالب، أو أضف شرائح بنفس التصميم عند الحاجة.
 - **الشريحة الأخيرة في كل اختبار تكويني: نموذج الإجابة الرسمي** في شريحة واحدة، وفق البند الثالث عشر.
@@ -592,7 +592,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 نموذج الإجابة وثيقة رسمية، ويجب أن يكون **في شريحة واحدة فقط** بمقاس شريحة القالب (A4 رأسي)، فيُطبع في ورقة واحدة:
 
 1. **الترويسة الرسمية:** اسم المدرسة «مجمع زايد التعليمي – سهيلة»، وعنوان حسب نوع الاختبار: «نموذج إجابة اختبار نهاية الفصل الدراسي – أصحاب الهمم» أو «نموذج إجابة الاختبار التكويني الأول – أصحاب الهمم» أو «نموذج إجابة الاختبار التكويني الثاني – أصحاب الهمم»، واستخدم شعار المدرسة الموجود في قالب الاختبار إن أمكن.
-2. **بيانات الاختبار:** المادة، الصف، الفصل الدراسي، العام الدراسي الحالي، الحلقة، والدرجة الكلية للاختبار (100 لاختبار نهاية الفصل، و15 أو 20 للاختبار التكويني).
+2. **بيانات الاختبار:** المادة، الصف، الفصل الدراسي، العام الدراسي الحالي، الحلقة، والدرجة الكلية للاختبار (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 3. **جدول الإجابات:** في جدول واحد منظم بالأعمدة: رقم السؤال، نوع السؤال، الإجابة الصحيحة، الدرجة.
    - في الاختيار من متعدد: رمز البديل الصحيح ونصه المختصر.
    - في التوصيل: أزواج المفردات الصحيحة ودرجة كل مفردة.
@@ -600,7 +600,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
    - في الإجابة القصيرة: عناصر الإجابة المقبولة بإيجاز ودرجة كل عنصر.
 4. **ملخص الدرجات:** حسب نوع الاختبار:
    - اختبار نهاية الفصل: الجزء الموضوعي 75، والجزء المقالي 25، والمجموع 100 (وفي اللغة الإنجليزية: Reading 75 وWriting 25).
-   - الاختبار التكويني: الجزء الموضوعي = المجموع (15 أو 20) (وفي اللغة الإنجليزية: Reading 15 وWriting 5، والمجموع 20).
+   - الاختبار التكويني: الجزء الموضوعي 20، والمجموع 20 (وفي اللغة الإنجليزية: Reading 15 وWriting 5، والمجموع 20).
 5. **التوقيعات:** خانات لاسم وتوقيع معلم المادة، ومعلم التربية الخاصة (المراجعة)، والتاريخ.
 
 ضوابط الورقة الواحدة:
@@ -633,7 +633,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - الالتزام بعدد الأسئلة المحدد للحلقة (أو للاختبار التكويني).
 - الالتزام بأنواع الأسئلة المحددة (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
 - الالتزام بنسبة 75% من الدرجات للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: Reading 75 وWriting 25).
-- صحة توزيع الدرجات ومجموعها (100 لاختبار نهاية الفصل، و15 أو 20 للاختبار التكويني).
+- صحة توزيع الدرجات ومجموعها (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - وضوح درجة كل سؤال وكل مفردة.
 - استخدام الأرقام الإنجليزية فقط.
 - صحة الإجابات.
@@ -713,7 +713,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - لا تتجاهل أي هدف وارد في الخطة.
 - لا تغير قالب الاختبار المعتمد.
 - لا تتجاوز عدد الأسئلة المحدد للحلقة أو للاختبار التكويني.
-- لا تتجاوز أو تقل عن الدرجة الكلية المحددة لكل اختبار (100 لاختبار نهاية الفصل، و15 أو 20 للاختبار التكويني).
+- لا تتجاوز أو تقل عن الدرجة الكلية المحددة لكل اختبار (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - لا تغير نسبة 75% المخصصة للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
 - لا تستخدم الأرقام الهندية أو العربية داخل الاختبار.
 - لا تكتب اسم الطالب أو أي بيانات شخصية عنه في أي ملف.
@@ -1099,12 +1099,12 @@ Prepare two formative exams from the same individual education plan, in addition
 
 | Cycle | Questions in each formative exam | Options | Marks |
 |---|---:|---:|---:|
-| Cycle 1 (grades 1–4) | 15 | 3 | 15 |
+| Cycle 1 (grades 1–4) | 15 | 3 | 20 |
 | Cycle 2 (grades 5–8) | 20 | 4 | 20 |
 | Cycle 3 (grades 9–12) | 20 | 4 | 20 |
 
 - **Question type: multiple choice only**, one correct option per question.
-- One mark per question.
+- **Marks:** in cycles 2 and 3, one mark per question. In cycle 1: **10 questions worth one mark and 5 harder questions worth two marks**, total 20; write each question's mark next to it.
 - There are no other question types in the formative exams (no matching, fill in the blank or short answer), and the end-of-semester 75% rule does not apply to them.
 - All the question-writing rules and English numerals apply.
 - Spread the correct answers evenly across the options and do not make them follow a pattern.
@@ -1114,8 +1114,8 @@ Prepare two formative exams from the same individual education plan, in addition
 
 - Each formative exam is a separate PowerPoint file, on a copy of **the same approved exam template**.
 - Change the cover title to "الاختبار التكويني الأول" (Formative exam 1) or "الاختبار التكويني الثاني" (Formative exam 2), and update the semester, year, subject and grade.
-- Marks table on the cover: objective part = the exam's total (15 or 20), written part "—" (none), total = the exam's total.
-- Part heading on every slide: "الجزء: الموضوعي" (objective part), and "لكل مفردة درجة واحدة" (one mark per item).
+- Marks table on the cover: objective part 20, written part "—" (none), total 20.
+- Part heading on every slide: "الجزء: الموضوعي" (objective part), and "لكل مفردة درجة واحدة" (one mark per item) (in cycle 1: write the slide's question marks as they are, or each question's mark next to it if they differ).
 - The same font sizes and "Slide size" rules: question 24 pt and options 22 pt on the printed page.
 - Delete the template's unused question slides, or add slides with the same design when needed.
 - **The last slide of each formative exam: the official answer key** on a single slide, following section 13.
@@ -1229,7 +1229,7 @@ Put the answer key on the **last slide** of the exam file, after all the questio
 The answer key is an official document and must fit **on a single slide** of the template's size (A4 portrait), so it prints on one page:
 
 1. **Official header:** the school name "مجمع زايد التعليمي – سهيلة" (Zayed Education Complex – Suhaila), and a title by exam type: "نموذج إجابة اختبار نهاية الفصل الدراسي – أصحاب الهمم" (End-of-semester exam answer key), "نموذج إجابة الاختبار التكويني الأول – أصحاب الهمم" (Formative exam 1 answer key) or "نموذج إجابة الاختبار التكويني الثاني – أصحاب الهمم" (Formative exam 2 answer key), and the school logo from the exam template if possible.
-2. **Exam details:** subject, grade, semester, current school year, cycle, and the exam's total mark (100 for the end-of-semester exam, 15 or 20 for a formative exam).
+2. **Exam details:** subject, grade, semester, current school year, cycle, and the exam's total mark (100 for the end-of-semester exam, 20 for a formative exam).
 3. **Answer table:** one organised table with the columns: question number, question type, correct answer, mark.
    - Multiple choice: the letter of the correct option and its short text.
    - Matching: the correct pairs and the mark of each item.
@@ -1237,7 +1237,7 @@ The answer key is an official document and must fit **on a single slide** of the
    - Short answer: the acceptable answer elements, briefly, and the mark of each element.
 4. **Marks summary:** by exam type:
    - End-of-semester exam: objective part 75, written part 25, total 100 (for English: Reading 75 and Writing 25).
-   - Formative exam: objective part = the total (15 or 20) (for English: Reading 15 and Writing 5, total 20).
+   - Formative exam: objective part 20, total 20 (for English: Reading 15 and Writing 5, total 20).
 5. **Signatures:** boxes for the name and signature of the subject teacher, the special education teacher (review), and the date.
 
 One-page rules:
@@ -1270,7 +1270,7 @@ Before delivering the files, carry out a full review that includes:
 - The number of questions set for the cycle (or for the formative exam) is respected.
 - The question types set are respected (except English: see section 12).
 - Multiple choice makes up 75% of the marks in the end-of-semester exam (except English: Reading 75 and Writing 25).
-- The marks and their total are correct (100 for the end-of-semester exam, 15 or 20 for a formative exam).
+- The marks and their total are correct (100 for the end-of-semester exam, 20 for a formative exam).
 - Each question's and item's mark is clear.
 - Only English numerals are used.
 - The answers are correct.
@@ -1350,7 +1350,7 @@ I want 4 separate files delivered:
 - Do not ignore any objective in the plan.
 - Do not change the approved exam template.
 - Do not exceed the number of questions set for the cycle or for the formative exam.
-- Do not go above or below the total mark set for each exam (100 for the end-of-semester exam, 15 or 20 for a formative exam).
+- Do not go above or below the total mark set for each exam (100 for the end-of-semester exam, 20 for a formative exam).
 - Do not change the 75% share for multiple choice in the end-of-semester exam (except English: see section 12).
 - Do not use Eastern Arabic (Hindi) numerals in the exam.
 - Do not write the student's name or any personal details in any file.
@@ -1749,12 +1749,12 @@ I want 4 separate files delivered:
 
 | الحلقة | عدد الأسئلة في كل اختبار تكويني | عدد البدائل | الدرجة |
 |---|---:|---:|---:|
-| الحلقة الأولى (الصفوف 1–4) | 15 | 3 | 15 |
+| الحلقة الأولى (الصفوف 1–4) | 15 | 3 | 20 |
 | الحلقة الثانية (الصفوف 5–8) | 20 | 4 | 20 |
 | الحلقة الثالثة (الصفوف 9–12) | 20 | 4 | 20 |
 
 - **نوع الأسئلة: اختيار من متعدد فقط**، وبديل واحد صحيح في كل سؤال.
-- لكل سؤال درجة واحدة.
+- **الدرجات:** في الحلقتين الثانية والثالثة لكل سؤال درجة واحدة. في الحلقة الأولى: **10 أسئلة بدرجة واحدة، و5 أسئلة أصعب بدرجتين**، والمجموع 20؛ واكتب درجة كل سؤال بجواره.
 - لا توجد أنواع أسئلة أخرى في الاختبارين التكوينيين (لا توصيل ولا ملء فراغ ولا إجابة قصيرة)، ولا تنطبق عليهما نسبة 75% الخاصة باختبار نهاية الفصل.
 - تنطبق جميع ضوابط صياغة الأسئلة والأرقام الإنجليزية.
 - وزّع الإجابات الصحيحة على البدائل بشكل متوازن، ولا تجعلها نمطاً متكرراً.
@@ -1764,8 +1764,8 @@ I want 4 separate files delivered:
 
 - كل اختبار تكويني في ملف PowerPoint مستقل، على نسخة من **قالب الاختبار المعتمد نفسه**.
 - غيّر عنوان الغلاف إلى «الاختبار التكويني الأول» أو «الاختبار التكويني الثاني»، وعدّل الفصل الدراسي والعام والمادة والصف.
-- جدول الدرجات في الغلاف: الجزء الموضوعي = الدرجة الكلية للاختبار (15 أو 20)، والجزء المقالي «—» (لا يوجد)، والمجموع = الدرجة الكلية.
-- عنوان الجزء في كل شريحة: «الجزء: الموضوعي»، وعبارة «لكل مفردة درجة واحدة».
+- جدول الدرجات في الغلاف: الجزء الموضوعي 20، والجزء المقالي «—» (لا يوجد)، والمجموع 20.
+- عنوان الجزء في كل شريحة: «الجزء: الموضوعي»، وعبارة «لكل مفردة درجة واحدة» (وفي الحلقة الأولى: اكتب درجة أسئلة الشريحة كما هي، أو درجة كل سؤال بجواره إذا اختلفت).
 - نفس أحجام الخط وقواعد «حجم الشريحة»: السؤال 24 نقطة والبدائل 22 نقطة على الورقة المطبوعة.
 - احذف شرائح الأسئلة الزائدة غير المستخدمة من القالب، أو أضف شرائح بنفس التصميم عند الحاجة.
 - **الشريحة الأخيرة في كل اختبار تكويني: نموذج الإجابة الرسمي** في شريحة واحدة، وفق البند الثالث عشر.
@@ -1879,7 +1879,7 @@ I want 4 separate files delivered:
 نموذج الإجابة وثيقة رسمية، ويجب أن يكون **في شريحة واحدة فقط** بمقاس شريحة القالب (A4 رأسي)، فيُطبع في ورقة واحدة:
 
 1. **الترويسة الرسمية:** اسم المدرسة «مجمع زايد التعليمي – سهيلة»، وعنوان حسب نوع الاختبار: «نموذج إجابة اختبار نهاية الفصل الدراسي – أصحاب الهمم» أو «نموذج إجابة الاختبار التكويني الأول – أصحاب الهمم» أو «نموذج إجابة الاختبار التكويني الثاني – أصحاب الهمم»، واستخدم شعار المدرسة الموجود في قالب الاختبار إن أمكن.
-2. **بيانات الاختبار:** المادة، الصف، الفصل الدراسي، العام الدراسي الحالي، الحلقة، والدرجة الكلية للاختبار (100 لاختبار نهاية الفصل، و15 أو 20 للاختبار التكويني).
+2. **بيانات الاختبار:** المادة، الصف، الفصل الدراسي، العام الدراسي الحالي، الحلقة، والدرجة الكلية للاختبار (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 3. **جدول الإجابات:** في جدول واحد منظم بالأعمدة: رقم السؤال، نوع السؤال، الإجابة الصحيحة، الدرجة.
    - في الاختيار من متعدد: رمز البديل الصحيح ونصه المختصر.
    - في التوصيل: أزواج المفردات الصحيحة ودرجة كل مفردة.
@@ -1887,7 +1887,7 @@ I want 4 separate files delivered:
    - في الإجابة القصيرة: عناصر الإجابة المقبولة بإيجاز ودرجة كل عنصر.
 4. **ملخص الدرجات:** حسب نوع الاختبار:
    - اختبار نهاية الفصل: الجزء الموضوعي 75، والجزء المقالي 25، والمجموع 100 (وفي اللغة الإنجليزية: Reading 75 وWriting 25).
-   - الاختبار التكويني: الجزء الموضوعي = المجموع (15 أو 20) (وفي اللغة الإنجليزية: Reading 15 وWriting 5، والمجموع 20).
+   - الاختبار التكويني: الجزء الموضوعي 20، والمجموع 20 (وفي اللغة الإنجليزية: Reading 15 وWriting 5، والمجموع 20).
 5. **التوقيعات:** خانات لاسم وتوقيع معلم المادة، ومعلم التربية الخاصة (المراجعة)، والتاريخ.
 
 ضوابط الورقة الواحدة:
@@ -1920,7 +1920,7 @@ I want 4 separate files delivered:
 - الالتزام بعدد الأسئلة المحدد للحلقة (أو للاختبار التكويني).
 - الالتزام بأنواع الأسئلة المحددة (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
 - الالتزام بنسبة 75% من الدرجات للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: Reading 75 وWriting 25).
-- صحة توزيع الدرجات ومجموعها (100 لاختبار نهاية الفصل، و15 أو 20 للاختبار التكويني).
+- صحة توزيع الدرجات ومجموعها (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - وضوح درجة كل سؤال وكل مفردة.
 - استخدام الأرقام الإنجليزية فقط.
 - صحة الإجابات.
@@ -2000,7 +2000,7 @@ I want 4 separate files delivered:
 - لا تتجاهل أي هدف وارد في الخطة.
 - لا تغير قالب الاختبار المعتمد.
 - لا تتجاوز عدد الأسئلة المحدد للحلقة أو للاختبار التكويني.
-- لا تتجاوز أو تقل عن الدرجة الكلية المحددة لكل اختبار (100 لاختبار نهاية الفصل، و15 أو 20 للاختبار التكويني).
+- لا تتجاوز أو تقل عن الدرجة الكلية المحددة لكل اختبار (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - لا تغير نسبة 75% المخصصة للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
 - لا تستخدم الأرقام الهندية أو العربية داخل الاختبار.
 - لا تكتب اسم الطالب أو أي بيانات شخصية عنه في أي ملف.
@@ -2385,12 +2385,12 @@ Prepare two formative exams from the same individual education plan, in addition
 
 | Cycle | Questions in each formative exam | Options | Marks |
 |---|---:|---:|---:|
-| Cycle 1 (grades 1–4) | 15 | 3 | 15 |
+| Cycle 1 (grades 1–4) | 15 | 3 | 20 |
 | Cycle 2 (grades 5–8) | 20 | 4 | 20 |
 | Cycle 3 (grades 9–12) | 20 | 4 | 20 |
 
 - **Question type: multiple choice only**, one correct option per question.
-- One mark per question.
+- **Marks:** in cycles 2 and 3, one mark per question. In cycle 1: **10 questions worth one mark and 5 harder questions worth two marks**, total 20; write each question's mark next to it.
 - There are no other question types in the formative exams (no matching, fill in the blank or short answer), and the end-of-semester 75% rule does not apply to them.
 - All the question-writing rules and English numerals apply.
 - Spread the correct answers evenly across the options and do not make them follow a pattern.
@@ -2400,8 +2400,8 @@ Prepare two formative exams from the same individual education plan, in addition
 
 - Each formative exam is a separate PowerPoint file, on a copy of **the same approved exam template**.
 - Change the cover title to "الاختبار التكويني الأول" (Formative exam 1) or "الاختبار التكويني الثاني" (Formative exam 2), and update the semester, year, subject and grade.
-- Marks table on the cover: objective part = the exam's total (15 or 20), written part "—" (none), total = the exam's total.
-- Part heading on every slide: "الجزء: الموضوعي" (objective part), and "لكل مفردة درجة واحدة" (one mark per item).
+- Marks table on the cover: objective part 20, written part "—" (none), total 20.
+- Part heading on every slide: "الجزء: الموضوعي" (objective part), and "لكل مفردة درجة واحدة" (one mark per item) (in cycle 1: write the slide's question marks as they are, or each question's mark next to it if they differ).
 - The same font sizes and "Slide size" rules: question 24 pt and options 22 pt on the printed page.
 - Delete the template's unused question slides, or add slides with the same design when needed.
 - **The last slide of each formative exam: the official answer key** on a single slide, following section 13.
@@ -2515,7 +2515,7 @@ Put the answer key on the **last slide** of the exam file, after all the questio
 The answer key is an official document and must fit **on a single slide** of the template's size (A4 portrait), so it prints on one page:
 
 1. **Official header:** the school name "مجمع زايد التعليمي – سهيلة" (Zayed Education Complex – Suhaila), and a title by exam type: "نموذج إجابة اختبار نهاية الفصل الدراسي – أصحاب الهمم" (End-of-semester exam answer key), "نموذج إجابة الاختبار التكويني الأول – أصحاب الهمم" (Formative exam 1 answer key) or "نموذج إجابة الاختبار التكويني الثاني – أصحاب الهمم" (Formative exam 2 answer key), and the school logo from the exam template if possible.
-2. **Exam details:** subject, grade, semester, current school year, cycle, and the exam's total mark (100 for the end-of-semester exam, 15 or 20 for a formative exam).
+2. **Exam details:** subject, grade, semester, current school year, cycle, and the exam's total mark (100 for the end-of-semester exam, 20 for a formative exam).
 3. **Answer table:** one organised table with the columns: question number, question type, correct answer, mark.
    - Multiple choice: the letter of the correct option and its short text.
    - Matching: the correct pairs and the mark of each item.
@@ -2523,7 +2523,7 @@ The answer key is an official document and must fit **on a single slide** of the
    - Short answer: the acceptable answer elements, briefly, and the mark of each element.
 4. **Marks summary:** by exam type:
    - End-of-semester exam: objective part 75, written part 25, total 100 (for English: Reading 75 and Writing 25).
-   - Formative exam: objective part = the total (15 or 20) (for English: Reading 15 and Writing 5, total 20).
+   - Formative exam: objective part 20, total 20 (for English: Reading 15 and Writing 5, total 20).
 5. **Signatures:** boxes for the name and signature of the subject teacher, the special education teacher (review), and the date.
 
 One-page rules:
@@ -2556,7 +2556,7 @@ Before delivering the files, carry out a full review that includes:
 - The number of questions set for the cycle (or for the formative exam) is respected.
 - The question types set are respected (except English: see section 12).
 - Multiple choice makes up 75% of the marks in the end-of-semester exam (except English: Reading 75 and Writing 25).
-- The marks and their total are correct (100 for the end-of-semester exam, 15 or 20 for a formative exam).
+- The marks and their total are correct (100 for the end-of-semester exam, 20 for a formative exam).
 - Each question's and item's mark is clear.
 - Only English numerals are used.
 - The answers are correct.
@@ -2636,7 +2636,7 @@ I want 4 separate files delivered:
 - Do not ignore any objective in the plan.
 - Do not change the approved exam template.
 - Do not exceed the number of questions set for the cycle or for the formative exam.
-- Do not go above or below the total mark set for each exam (100 for the end-of-semester exam, 15 or 20 for a formative exam).
+- Do not go above or below the total mark set for each exam (100 for the end-of-semester exam, 20 for a formative exam).
 - Do not change the 75% share for multiple choice in the end-of-semester exam (except English: see section 12).
 - Do not use Eastern Arabic (Hindi) numerals in the exam.
 - Do not write the student's name or any personal details in any file.
