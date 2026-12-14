@@ -533,6 +533,11 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 ينطبق هذا القسم فقط عندما تكون المادة في الملفات المرفقة هي **اللغة الإنجليزية**، ولا يغيّر شيئاً في المواد الأخرى. جميع التعليمات العامة (القالب، الخط وحجمه، الأرقام، نموذج الإجابة) تبقى كما هي، ويُستثنى منها في هذه المادة فقط: أنواع الأسئلة المقررة للحلقة، ونسبة 75% للاختيار من متعدد، وقاعدة «الاختيار من متعدد فقط» في الاختبارين التكوينيين.
 
 - **المرجع الأساسي هو الخطة التربوية الفردية للطالب:** اختر المهارات والأسئلة منها فقط، ولا تُدرج في الاختبار أي مهارة لم تُستهدف أو لم تُدرَّس للطالب.
+- **كتاب المادة في اللغة الإنجليزية:** قد لا يلتزم المعلم بالكتاب، ويدرّس بأوراق عمل وتدريبات مبنية على أهداف الخطة. إذا لم يرفق المعلم الكتاب، أو ذكر أنه لا يلتزم به، فلا تطلبه ولا تتوقف، واعتمد على:
+  1. **الخطة التربوية الفردية** أولاً، فهي المرجع للأهداف والمهارات.
+  2. **أوراق العمل والتدريبات التي يرفقها المعلم** بدلاً من الكتاب: استخدم مفرداتها وجملها وأنماط تدريباتها في المذكرة والاختبارات.
+  3. إذا لم يرفق أوراق عمل، فأنشئ المحتوى من أهداف الخطة نفسها، بكلمات شائعة مألوفة وجمل بسيطة تناسب مستوى الطالب.
+  - لا تضف أهدافاً أو مهارات غير موجودة في الخطة، واذكر في بداية ردك المصدر الذي اعتمدت عليه.
 - يتكوّن اختبار اللغة الإنجليزية من قسمين: **Reading** و**Writing**.
 - في هذه المادة تحل أنماط الأسئلة التالية محل قائمة أنواع الأسئلة العامة للحلقة.
 
@@ -1171,6 +1176,11 @@ Prepare two formative exams from the same individual education plan, in addition
 This section applies only when the subject in the attached files is **English**; it changes nothing for other subjects. All the general instructions (template, font and size, numerals, answer key) stay as they are; for this subject only, the following are replaced: the question types set for the cycle, the 75% multiple-choice share, and the "multiple choice only" rule for formative exams.
 
 - **The student's individual education plan is the main reference:** choose skills and questions only from it, and include no skill in the exam that was not targeted or taught to the student.
+- **The textbook in English:** the teacher may not follow the textbook and may teach with worksheets and exercises built on the plan's objectives. If the teacher does not attach the textbook, or says they do not follow it, do not ask for it and do not stop; rely on:
+  1. **The individual education plan** first, as the reference for objectives and skills.
+  2. **The worksheets and exercises the teacher attaches** instead of the textbook: use their vocabulary, sentences and exercise patterns in the notes and exams.
+  3. If no worksheets are attached, build the content from the plan's objectives themselves, with common, familiar words and simple sentences suited to the student's level.
+  - Do not add objectives or skills that are not in the plan, and state at the start of your reply which source you relied on.
 - The English exam has two sections: **Reading** and **Writing**.
 - For this subject, the question patterns below replace the general list of question types for the cycle.
 
@@ -1377,7 +1387,7 @@ I want 4 separate files delivered:
 - Prepare formative exam 1 (first half of the plan) and formative exam 2 (second half of the plan) following section 10 (except English: see section 12), each ending with its answer key.
 
 **The final goal:** to produce complete study notes, an end-of-semester exam and two formative exams that match the individual education plan, the subject textbook and the general guidelines for exams of students of determination, while fully keeping the school's official approved exam template, giving the student a comfortable and clear reading experience, and keeping file sizes small so they are easy to share and upload to the Daam platform.
-`)},tr=()=>er(Qn()),nr=()=>{let e=$n();return e?`<p class="xs mut">${p(`آخر تحديث للأمر: `,`Prompt last updated: `)}${g(e.at)} — ${m(e.by)}</p>`:``},rr=()=>`<div class="row">${G(`promptCopy`,p(`نسخ الأمر`,`Copy prompt`),{cls:`p`,ic:`copy`})}${G(`promptDl`,p(`تنزيل الأمر كملف`,`Download as a file`),{ic:`dl`})}</div>`,ir=()=>{let e=[[`blue`,`file`,p(`الخطة التربوية الفردية`,`Individual Education Plan (IEP)`),p(`خطة الطالب للفصل الدراسي: الأهداف والمهارات المطلوب تدريسها وقياسها.`,`The student’s plan for the semester: the objectives and skills to teach and assess.`),``],[`green`,`book`,p(`كتاب المادة`,`Subject textbook`),p(`كتاب المادة للفصل الحالي، وهو المرجع لمحتوى المذكرة وأسئلة الاختبار.`,`The current semester’s textbook, the reference for the notes and the exam questions.`),``],[`amber`,`up`,p(`قالب الاختبار المعتمد`,`Approved exam template`),p(`ملف PowerPoint من «القوالب المعتمدة» في المنصة، يُستخدم كما هو دون تغيير تصميمه.`,`The PowerPoint file from “Approved templates” on the platform, used as it is without changing its design.`),G(`go`,p(`فتح القوالب المعتمدة`,`Open approved templates`),{cls:`s`,ic:`dl`,d:{view:`templates`}})]];return`<div class="card col" style="gap:10px"><h2>${p(`أرفق هذه الملفات الثلاثة مع الأمر في محادثة Claude`,`Attach these three files with the prompt in the Claude chat`)}</h2>
+`)},tr=()=>er(Qn()),nr=()=>{let e=$n();return e?`<p class="xs mut">${p(`آخر تحديث للأمر: `,`Prompt last updated: `)}${g(e.at)} — ${m(e.by)}</p>`:``},rr=()=>`<div class="row">${G(`promptCopy`,p(`نسخ الأمر`,`Copy prompt`),{cls:`p`,ic:`copy`})}${G(`promptDl`,p(`تنزيل الأمر كملف`,`Download as a file`),{ic:`dl`})}</div>`,ir=()=>{let e=[[`blue`,`file`,p(`الخطة التربوية الفردية`,`Individual Education Plan (IEP)`),p(`خطة الطالب للفصل الدراسي: الأهداف والمهارات المطلوب تدريسها وقياسها.`,`The student’s plan for the semester: the objectives and skills to teach and assess.`),``],[`green`,`book`,p(`كتاب المادة`,`Subject textbook`),p(`كتاب المادة للفصل الحالي، وهو المرجع لمحتوى المذكرة وأسئلة الاختبار. في اللغة الإنجليزية: إن لم تكن ملتزماً بالكتاب، أرفق أوراق العمل والتدريبات التي تدرّسها بدلاً منه.`,`The current semester’s textbook, the reference for the notes and the exam questions. In English: if you do not follow the textbook, attach the worksheets and exercises you teach with instead.`),``],[`amber`,`up`,p(`قالب الاختبار المعتمد`,`Approved exam template`),p(`ملف PowerPoint من «القوالب المعتمدة» في المنصة، يُستخدم كما هو دون تغيير تصميمه.`,`The PowerPoint file from “Approved templates” on the platform, used as it is without changing its design.`),G(`go`,p(`فتح القوالب المعتمدة`,`Open approved templates`),{cls:`s`,ic:`dl`,d:{view:`templates`}})]];return`<div class="card col" style="gap:10px"><h2>${p(`أرفق هذه الملفات الثلاثة مع الأمر في محادثة Claude`,`Attach these three files with the prompt in the Claude chat`)}</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px">${e.map(([e,t,n,r,i],a)=>`<div class="col" style="gap:6px;background:var(--${e}-b);color:var(--ink);border-radius:12px;padding:14px;border-inline-start:5px solid var(--${e})"><div class="row" style="gap:8px;color:var(--${e})"><span class="b" style="font-size:1.4rem">${a+1}</span>${O(t)}<span class="b" style="font-size:1.05rem">${n}</span></div><span class="sm">${r}</span>${i}</div>`).join(``)}</div>
   <p class="sm" style="background:var(--soft);border-radius:10px;padding:10px 12px;margin:0">${O(`print`)} <span class="b">${p(`عند طباعة الاختبار:`,`When printing the exam:`)}</span> ${p(`اختر «شرائح بملء الصفحة» وفعّل «ملاءمة للورق»، ولا تطبع أكثر من شريحة في الورقة، حتى يبقى خط السؤال 24 والبدائل 22.`,`choose “Full Page Slides” and turn on “Scale to Fit Paper”, and never print more than one slide per sheet, so questions stay 24 pt and options 22 pt.`)}</p>
   <p class="xs mut">${p(`إذا كانت الخطة التربوية الفردية للعام كاملاً، يُعدّ Claude متطلبات الفصول المتبقية فقط، فصلاً بعد فصل.`,`If the individual education plan covers the whole year, Claude prepares only the remaining semesters, one semester at a time.`)}</p>
@@ -1822,6 +1832,11 @@ I want 4 separate files delivered:
 ينطبق هذا القسم فقط عندما تكون المادة في الملفات المرفقة هي **اللغة الإنجليزية**، ولا يغيّر شيئاً في المواد الأخرى. جميع التعليمات العامة (القالب، الخط وحجمه، الأرقام، نموذج الإجابة) تبقى كما هي، ويُستثنى منها في هذه المادة فقط: أنواع الأسئلة المقررة للحلقة، ونسبة 75% للاختيار من متعدد، وقاعدة «الاختيار من متعدد فقط» في الاختبارين التكوينيين.
 
 - **المرجع الأساسي هو الخطة التربوية الفردية للطالب:** اختر المهارات والأسئلة منها فقط، ولا تُدرج في الاختبار أي مهارة لم تُستهدف أو لم تُدرَّس للطالب.
+- **كتاب المادة في اللغة الإنجليزية:** قد لا يلتزم المعلم بالكتاب، ويدرّس بأوراق عمل وتدريبات مبنية على أهداف الخطة. إذا لم يرفق المعلم الكتاب، أو ذكر أنه لا يلتزم به، فلا تطلبه ولا تتوقف، واعتمد على:
+  1. **الخطة التربوية الفردية** أولاً، فهي المرجع للأهداف والمهارات.
+  2. **أوراق العمل والتدريبات التي يرفقها المعلم** بدلاً من الكتاب: استخدم مفرداتها وجملها وأنماط تدريباتها في المذكرة والاختبارات.
+  3. إذا لم يرفق أوراق عمل، فأنشئ المحتوى من أهداف الخطة نفسها، بكلمات شائعة مألوفة وجمل بسيطة تناسب مستوى الطالب.
+  - لا تضف أهدافاً أو مهارات غير موجودة في الخطة، واذكر في بداية ردك المصدر الذي اعتمدت عليه.
 - يتكوّن اختبار اللغة الإنجليزية من قسمين: **Reading** و**Writing**.
 - في هذه المادة تحل أنماط الأسئلة التالية محل قائمة أنواع الأسئلة العامة للحلقة.
 
@@ -2459,6 +2474,11 @@ Prepare two formative exams from the same individual education plan, in addition
 This section applies only when the subject in the attached files is **English**; it changes nothing for other subjects. All the general instructions (template, font and size, numerals, answer key) stay as they are; for this subject only, the following are replaced: the question types set for the cycle, the 75% multiple-choice share, and the "multiple choice only" rule for formative exams.
 
 - **The student's individual education plan is the main reference:** choose skills and questions only from it, and include no skill in the exam that was not targeted or taught to the student.
+- **The textbook in English:** the teacher may not follow the textbook and may teach with worksheets and exercises built on the plan's objectives. If the teacher does not attach the textbook, or says they do not follow it, do not ask for it and do not stop; rely on:
+  1. **The individual education plan** first, as the reference for objectives and skills.
+  2. **The worksheets and exercises the teacher attaches** instead of the textbook: use their vocabulary, sentences and exercise patterns in the notes and exams.
+  3. If no worksheets are attached, build the content from the plan's objectives themselves, with common, familiar words and simple sentences suited to the student's level.
+  - Do not add objectives or skills that are not in the plan, and state at the start of your reply which source you relied on.
 - The English exam has two sections: **Reading** and **Writing**.
 - For this subject, the question patterns below replace the general list of question types for the cycle.
 
