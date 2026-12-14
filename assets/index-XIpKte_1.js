@@ -536,7 +536,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - **كتاب المادة في اللغة الإنجليزية:** قد لا يلتزم المعلم بالكتاب، ويدرّس بأوراق عمل وتدريبات مبنية على أهداف الخطة. إذا لم يرفق المعلم الكتاب، أو ذكر أنه لا يلتزم به، فلا تطلبه ولا تتوقف، واعتمد على:
   1. **الخطة التربوية الفردية** أولاً، فهي المرجع للأهداف والمهارات.
   2. **أوراق العمل والتدريبات التي يرفقها المعلم** بدلاً من الكتاب: استخدم مفرداتها وجملها وأنماط تدريباتها في المذكرة والاختبارات.
-  3. إذا لم يرفق أوراق عمل، فأنشئ المحتوى من أهداف الخطة نفسها، بكلمات شائعة مألوفة وجمل بسيطة تناسب مستوى الطالب.
+  3. إذا لم يرفق أوراق عمل، فلا تسأل المعلم، وأنشئ المحتوى من أهداف الخطة نفسها **بأبسط الكلمات الممكنة**، لأن مستوى هؤلاء الطلبة في اللغة الإنجليزية ضعيف جداً: كلمات قصيرة وشائعة جداً من الحياة اليومية (مثل cat, dog, sun, ball, red, big)، وجمل قصيرة جداً من 2–4 كلمات (مثل I see a cat.).
   - لا تضف أهدافاً أو مهارات غير موجودة في الخطة، واذكر في بداية ردك المصدر الذي اعتمدت عليه.
 - يتكوّن اختبار اللغة الإنجليزية من قسمين: **Reading** و**Writing**.
 - في هذه المادة تحل أنماط الأسئلة التالية محل قائمة أنواع الأسئلة العامة للحلقة.
@@ -1179,7 +1179,7 @@ This section applies only when the subject in the attached files is **English**;
 - **The textbook in English:** the teacher may not follow the textbook and may teach with worksheets and exercises built on the plan's objectives. If the teacher does not attach the textbook, or says they do not follow it, do not ask for it and do not stop; rely on:
   1. **The individual education plan** first, as the reference for objectives and skills.
   2. **The worksheets and exercises the teacher attaches** instead of the textbook: use their vocabulary, sentences and exercise patterns in the notes and exams.
-  3. If no worksheets are attached, build the content from the plan's objectives themselves, with common, familiar words and simple sentences suited to the student's level.
+  3. If no worksheets are attached, do not ask the teacher; build the content from the plan's objectives themselves **with the simplest words possible**, because these students' level in English is very weak: very short, very common everyday words (such as cat, dog, sun, ball, red, big), and very short sentences of 2–4 words (such as I see a cat.).
   - Do not add objectives or skills that are not in the plan, and state at the start of your reply which source you relied on.
 - The English exam has two sections: **Reading** and **Writing**.
 - For this subject, the question patterns below replace the general list of question types for the cycle.
@@ -1835,7 +1835,7 @@ I want 4 separate files delivered:
 - **كتاب المادة في اللغة الإنجليزية:** قد لا يلتزم المعلم بالكتاب، ويدرّس بأوراق عمل وتدريبات مبنية على أهداف الخطة. إذا لم يرفق المعلم الكتاب، أو ذكر أنه لا يلتزم به، فلا تطلبه ولا تتوقف، واعتمد على:
   1. **الخطة التربوية الفردية** أولاً، فهي المرجع للأهداف والمهارات.
   2. **أوراق العمل والتدريبات التي يرفقها المعلم** بدلاً من الكتاب: استخدم مفرداتها وجملها وأنماط تدريباتها في المذكرة والاختبارات.
-  3. إذا لم يرفق أوراق عمل، فأنشئ المحتوى من أهداف الخطة نفسها، بكلمات شائعة مألوفة وجمل بسيطة تناسب مستوى الطالب.
+  3. إذا لم يرفق أوراق عمل، فلا تسأل المعلم، وأنشئ المحتوى من أهداف الخطة نفسها **بأبسط الكلمات الممكنة**، لأن مستوى هؤلاء الطلبة في اللغة الإنجليزية ضعيف جداً: كلمات قصيرة وشائعة جداً من الحياة اليومية (مثل cat, dog, sun, ball, red, big)، وجمل قصيرة جداً من 2–4 كلمات (مثل I see a cat.).
   - لا تضف أهدافاً أو مهارات غير موجودة في الخطة، واذكر في بداية ردك المصدر الذي اعتمدت عليه.
 - يتكوّن اختبار اللغة الإنجليزية من قسمين: **Reading** و**Writing**.
 - في هذه المادة تحل أنماط الأسئلة التالية محل قائمة أنواع الأسئلة العامة للحلقة.
@@ -2477,7 +2477,7 @@ This section applies only when the subject in the attached files is **English**;
 - **The textbook in English:** the teacher may not follow the textbook and may teach with worksheets and exercises built on the plan's objectives. If the teacher does not attach the textbook, or says they do not follow it, do not ask for it and do not stop; rely on:
   1. **The individual education plan** first, as the reference for objectives and skills.
   2. **The worksheets and exercises the teacher attaches** instead of the textbook: use their vocabulary, sentences and exercise patterns in the notes and exams.
-  3. If no worksheets are attached, build the content from the plan's objectives themselves, with common, familiar words and simple sentences suited to the student's level.
+  3. If no worksheets are attached, do not ask the teacher; build the content from the plan's objectives themselves **with the simplest words possible**, because these students' level in English is very weak: very short, very common everyday words (such as cat, dog, sun, ball, red, big), and very short sentences of 2–4 words (such as I see a cat.).
   - Do not add objectives or skills that are not in the plan, and state at the start of your reply which source you relied on.
 - The English exam has two sections: **Reading** and **Writing**.
 - For this subject, the question patterns below replace the general list of question types for the cycle.
