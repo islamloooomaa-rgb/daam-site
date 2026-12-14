@@ -304,10 +304,28 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - تصميم إطار خارجي أنيق ومتناسق لجميع صفحات المذكرة، وليس صفحة الغلاف فقط.
 - اعتماد هوية بصرية موحدة لجميع صفحات المذكرة.
 - استخدام ألوان هادئة ومتناسقة ومريحة للعين، مع إمكانية تخصيص لون مميز لكل وحدة أو موضوع.
-- تصميم غلاف احترافي يتضمن اسم المادة، الصف الدراسي، عنوان المذكرة، والفصل الدراسي.
+- تصميم غلاف احترافي يتضمن اسم المادة، الصف الدراسي، عنوان المذكرة، والفصل الدراسي (انظر «غلاف المذكرة» أدناه).
 - وضع عناوين رئيسية وفرعية واضحة ومميزة بصريًا.
 - استخدام مربعات وأقسام منظمة لتمييز المعلومات المهمة والتعريفات والقواعد والأمثلة.
 - إضافة ترقيم للصفحات وترويسة وتذييل منسقين عند الحاجة.
+
+### غلاف المذكرة (إلزامي)
+
+يتضمن غلاف كل مذكرة، بهذا الترتيب من الأعلى:
+
+1. **مجمع زايد التعليمي – سهيلة**
+2. وتحته: **قسم التربية الخاصة**
+3. عنوان المذكرة، واسم المادة، والصف، والفصل الدراسي، والعام الدراسي.
+4. ثلاث خانات للأسماء:
+   - **معلم المادة:** خانة فارغة (..................) يكتب فيها المعلم اسمه.
+   - **معلم التربية الخاصة:** حسب الحلقة وجنس الطالب:
+     - طالب (ذكر) في الحلقة الثانية أو الثالثة: «معلم التربية الخاصة: أ. إسلام المغبون».
+     - طالب (ذكر) في الحلقة الأولى: «معلمة التربية الخاصة: أ. مروة أبو جاموس».
+     - طالبة في أي حلقة: «معلمة التربية الخاصة: أ. مروة أبو جاموس».
+   - **مديرة المجمع: أ. مريم الغفلي**
+- الحلقة الأولى: الصفوف 1–4، والثانية: الصفوف 5–8، والثالثة: الصفوف 9–12.
+- إذا لم يتضح من الخطة هل الخطة لطالب أم لطالبة، فاسأل المعلم قبل إعداد الغلاف.
+- لا تكتب اسم الطالب في الغلاف (انظر «حماية بيانات الطالب»).
 
 ### 2. تنسيق المحتوى التعليمي
 
@@ -386,6 +404,14 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - عدم تكديس المعلومات أو وضع نصوص كثيرة في الصفحة الواحدة.
 - إبراز الكلمات والمفاهيم المهمة بطريقة واضحة.
 - التأكد من وضوح النص عند الطباعة بالأبيض والأسود أيضاً.
+
+### اتجاه النص والرموز والجداول في ملفات Word:
+
+- اضبط المستند كاملاً من اليمين لليسار (RTL): الاتجاه الافتراضي للفقرات، واتجاه الصفحة، واتجاه جميع الجداول، ولغة النص العربية.
+- في مذكرة اللغة الإنجليزية: الفقرات العربية من اليمين لليسار، والفقرات الإنجليزية من اليسار لليمين، واجعل كل لغة في سطر أو خلية مستقلة قدر الإمكان.
+- تأكد من سلامة الأرقام والأقواس عند خلط اللغتين، وأن العام الدراسي يظهر 2026-2027.
+- لا تستخدم رموزاً خاصة كنص مثل ✓ ✏ ★ →، لأنها قد تظهر حروفاً غريبة على بعض الأجهزة. استخدم بدلاً منها صوراً صغيرة أو النقطة العادية (•).
+- اجعل محاذاة النص داخل جميع الجداول **للوسط** (أفقياً وعمودياً).
 
 ### في الاختبارات (PowerPoint):
 
@@ -1031,10 +1057,28 @@ Treat the study notes as a small textbook for the student and the parent, not ju
 - Design an elegant, consistent outer border for every page of the notes, not only the cover.
 - Use one consistent visual identity across all pages.
 - Use calm, harmonious colours that are easy on the eyes; a distinctive colour may be given to each unit or topic.
-- Design a professional cover with the subject name, grade, the title of the notes and the semester.
+- Design a professional cover with the subject name, grade, the title of the notes and the semester (see "Cover of the notes" below).
 - Use clear, visually distinct main headings and subheadings.
 - Use boxes and organised sections to set apart important information, definitions, rules and examples.
 - Add page numbers and a formatted header and footer where needed.
+
+### Cover of the notes (mandatory)
+
+Every set of notes has a cover with, from the top, in this order:
+
+1. **مجمع زايد التعليمي – سهيلة** (Zayed Education Complex – Suhaila)
+2. Below it: **قسم التربية الخاصة** (Special Education Department)
+3. The title of the notes, the subject, grade, semester and school year.
+4. Three name fields:
+   - **Subject teacher:** an empty field (..................) for the teacher to write their name.
+   - **Special education teacher:** by cycle and the student's gender:
+     - A boy in cycle 2 or 3: "معلم التربية الخاصة: أ. إسلام المغبون".
+     - A boy in cycle 1: "معلمة التربية الخاصة: أ. مروة أبو جاموس".
+     - A girl in any cycle: "معلمة التربية الخاصة: أ. مروة أبو جاموس".
+   - **Complex principal:** "مديرة المجمع: أ. مريم الغفلي".
+- Cycle 1: grades 1–4; cycle 2: grades 5–8; cycle 3: grades 9–12.
+- If the plan does not make clear whether the student is a boy or a girl, ask the teacher before preparing the cover.
+- Do not write the student's name on the cover (see "Protecting the student's data").
 
 ### 2. Formatting the learning content
 
@@ -1113,6 +1157,14 @@ Design every file so that it is easy to read for students of determination, taki
 - Do not crowd information or put too much text on one page.
 - Highlight important words and concepts clearly.
 - Make sure the text is also clear when printed in black and white.
+
+### Text direction, symbols and tables in Word files:
+
+- Set the whole document right to left (RTL): the default paragraph direction, the page direction, the direction of every table, and Arabic as the text language.
+- In English notes: Arabic paragraphs right to left and English paragraphs left to right; keep each language on its own line or cell as far as possible.
+- Check that numbers and brackets are correct where the two languages mix, and that the school year shows as 2026-2027.
+- Do not use special symbols as text, such as ✓ ✏ ★ →, because they can show as strange letters on some devices. Use small pictures or the ordinary bullet (•) instead.
+- Centre the text inside every table (horizontally and vertically).
 
 ### In the exams (PowerPoint):
 
@@ -1771,10 +1823,28 @@ I want 4 separate files delivered:
 - تصميم إطار خارجي أنيق ومتناسق لجميع صفحات المذكرة، وليس صفحة الغلاف فقط.
 - اعتماد هوية بصرية موحدة لجميع صفحات المذكرة.
 - استخدام ألوان هادئة ومتناسقة ومريحة للعين، مع إمكانية تخصيص لون مميز لكل وحدة أو موضوع.
-- تصميم غلاف احترافي يتضمن اسم المادة، الصف الدراسي، عنوان المذكرة، والفصل الدراسي.
+- تصميم غلاف احترافي يتضمن اسم المادة، الصف الدراسي، عنوان المذكرة، والفصل الدراسي (انظر «غلاف المذكرة» أدناه).
 - وضع عناوين رئيسية وفرعية واضحة ومميزة بصريًا.
 - استخدام مربعات وأقسام منظمة لتمييز المعلومات المهمة والتعريفات والقواعد والأمثلة.
 - إضافة ترقيم للصفحات وترويسة وتذييل منسقين عند الحاجة.
+
+### غلاف المذكرة (إلزامي)
+
+يتضمن غلاف كل مذكرة، بهذا الترتيب من الأعلى:
+
+1. **مجمع زايد التعليمي – سهيلة**
+2. وتحته: **قسم التربية الخاصة**
+3. عنوان المذكرة، واسم المادة، والصف، والفصل الدراسي، والعام الدراسي.
+4. ثلاث خانات للأسماء:
+   - **معلم المادة:** خانة فارغة (..................) يكتب فيها المعلم اسمه.
+   - **معلم التربية الخاصة:** حسب الحلقة وجنس الطالب:
+     - طالب (ذكر) في الحلقة الثانية أو الثالثة: «معلم التربية الخاصة: أ. إسلام المغبون».
+     - طالب (ذكر) في الحلقة الأولى: «معلمة التربية الخاصة: أ. مروة أبو جاموس».
+     - طالبة في أي حلقة: «معلمة التربية الخاصة: أ. مروة أبو جاموس».
+   - **مديرة المجمع: أ. مريم الغفلي**
+- الحلقة الأولى: الصفوف 1–4، والثانية: الصفوف 5–8، والثالثة: الصفوف 9–12.
+- إذا لم يتضح من الخطة هل الخطة لطالب أم لطالبة، فاسأل المعلم قبل إعداد الغلاف.
+- لا تكتب اسم الطالب في الغلاف (انظر «حماية بيانات الطالب»).
 
 ### 2. تنسيق المحتوى التعليمي
 
@@ -1853,6 +1923,14 @@ I want 4 separate files delivered:
 - عدم تكديس المعلومات أو وضع نصوص كثيرة في الصفحة الواحدة.
 - إبراز الكلمات والمفاهيم المهمة بطريقة واضحة.
 - التأكد من وضوح النص عند الطباعة بالأبيض والأسود أيضاً.
+
+### اتجاه النص والرموز والجداول في ملفات Word:
+
+- اضبط المستند كاملاً من اليمين لليسار (RTL): الاتجاه الافتراضي للفقرات، واتجاه الصفحة، واتجاه جميع الجداول، ولغة النص العربية.
+- في مذكرة اللغة الإنجليزية: الفقرات العربية من اليمين لليسار، والفقرات الإنجليزية من اليسار لليمين، واجعل كل لغة في سطر أو خلية مستقلة قدر الإمكان.
+- تأكد من سلامة الأرقام والأقواس عند خلط اللغتين، وأن العام الدراسي يظهر 2026-2027.
+- لا تستخدم رموزاً خاصة كنص مثل ✓ ✏ ★ →، لأنها قد تظهر حروفاً غريبة على بعض الأجهزة. استخدم بدلاً منها صوراً صغيرة أو النقطة العادية (•).
+- اجعل محاذاة النص داخل جميع الجداول **للوسط** (أفقياً وعمودياً).
 
 ### في الاختبارات (PowerPoint):
 
@@ -2497,10 +2575,28 @@ Treat the study notes as a small textbook for the student and the parent, not ju
 - Design an elegant, consistent outer border for every page of the notes, not only the cover.
 - Use one consistent visual identity across all pages.
 - Use calm, harmonious colours that are easy on the eyes; a distinctive colour may be given to each unit or topic.
-- Design a professional cover with the subject name, grade, the title of the notes and the semester.
+- Design a professional cover with the subject name, grade, the title of the notes and the semester (see "Cover of the notes" below).
 - Use clear, visually distinct main headings and subheadings.
 - Use boxes and organised sections to set apart important information, definitions, rules and examples.
 - Add page numbers and a formatted header and footer where needed.
+
+### Cover of the notes (mandatory)
+
+Every set of notes has a cover with, from the top, in this order:
+
+1. **مجمع زايد التعليمي – سهيلة** (Zayed Education Complex – Suhaila)
+2. Below it: **قسم التربية الخاصة** (Special Education Department)
+3. The title of the notes, the subject, grade, semester and school year.
+4. Three name fields:
+   - **Subject teacher:** an empty field (..................) for the teacher to write their name.
+   - **Special education teacher:** by cycle and the student's gender:
+     - A boy in cycle 2 or 3: "معلم التربية الخاصة: أ. إسلام المغبون".
+     - A boy in cycle 1: "معلمة التربية الخاصة: أ. مروة أبو جاموس".
+     - A girl in any cycle: "معلمة التربية الخاصة: أ. مروة أبو جاموس".
+   - **Complex principal:** "مديرة المجمع: أ. مريم الغفلي".
+- Cycle 1: grades 1–4; cycle 2: grades 5–8; cycle 3: grades 9–12.
+- If the plan does not make clear whether the student is a boy or a girl, ask the teacher before preparing the cover.
+- Do not write the student's name on the cover (see "Protecting the student's data").
 
 ### 2. Formatting the learning content
 
@@ -2579,6 +2675,14 @@ Design every file so that it is easy to read for students of determination, taki
 - Do not crowd information or put too much text on one page.
 - Highlight important words and concepts clearly.
 - Make sure the text is also clear when printed in black and white.
+
+### Text direction, symbols and tables in Word files:
+
+- Set the whole document right to left (RTL): the default paragraph direction, the page direction, the direction of every table, and Arabic as the text language.
+- In English notes: Arabic paragraphs right to left and English paragraphs left to right; keep each language on its own line or cell as far as possible.
+- Check that numbers and brackets are correct where the two languages mix, and that the school year shows as 2026-2027.
+- Do not use special symbols as text, such as ✓ ✏ ★ →, because they can show as strange letters on some devices. Use small pictures or the ordinary bullet (•) instead.
+- Centre the text inside every table (horizontally and vertically).
 
 ### In the exams (PowerPoint):
 
