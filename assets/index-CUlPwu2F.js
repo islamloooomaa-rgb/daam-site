@@ -293,6 +293,80 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - تكون منظمة وجذابة وسهلة القراءة والطباعة.
 - تستخدم صوراً ورسومات توضيحية مناسبة عند الحاجة.
 
+## قسم إلزامي: معايير التصميم والإخراج الفني للمذكرات التعليمية
+
+يجب التعامل مع المذكرة التعليمية باعتبارها كتابًا تعليميًا مصغرًا موجّهًا للطالب وولي الأمر، وليست مجرد ملف نصي يحتوي على معلومات وأسئلة.
+
+**الهدف:** إنتاج مذكرة تعليمية احترافية وجذابة بصريًا، تصلح للطباعة والاستخدام المنزلي، وتساعد ولي الأمر على تدريس المحتوى للطالب بسهولة، مع مراعاة الفروق الفردية واحتياجات طلاب التربية الخاصة.
+
+### 1. الهوية البصرية والتنسيق العام
+
+- تصميم إطار خارجي أنيق ومتناسق لجميع صفحات المذكرة، وليس صفحة الغلاف فقط.
+- اعتماد هوية بصرية موحدة لجميع صفحات المذكرة.
+- استخدام ألوان هادئة ومتناسقة ومريحة للعين، مع إمكانية تخصيص لون مميز لكل وحدة أو موضوع.
+- تصميم غلاف احترافي يتضمن اسم المادة، الصف الدراسي، عنوان المذكرة، والفصل الدراسي.
+- وضع عناوين رئيسية وفرعية واضحة ومميزة بصريًا.
+- استخدام مربعات وأقسام منظمة لتمييز المعلومات المهمة والتعريفات والقواعد والأمثلة.
+- إضافة ترقيم للصفحات وترويسة وتذييل منسقين عند الحاجة.
+
+### 2. تنسيق المحتوى التعليمي
+
+- تقسيم المذكرة إلى وحدات ودروس مرتبة ومتسلسلة.
+- تقديم كل درس بطريقة واضحة تبدأ بعنوان الدرس والهدف التعليمي.
+- إبراز المفاهيم الأساسية والمعلومات المهمة داخل إطارات أو مربعات مميزة.
+- تنسيق الأمثلة المحلولة بصورة منفصلة عن التدريبات.
+- استخدام الجداول والرسوم التوضيحية والأيقونات التعليمية عند الحاجة.
+- ترك مساحات مناسبة للإجابة والكتابة والتدريب.
+- تجنب تكديس المعلومات أو وضع نصوص طويلة في صفحة واحدة.
+- عدم ترك مساحات فارغة كبيرة ناتجة عن سوء توزيع المحتوى.
+- عدم فصل السؤال عن خياراته أو المثال عن شرحه بين صفحتين قدر الإمكان.
+
+### 3. مراعاة خصائص طلاب التربية الخاصة
+
+- استخدام خطوط عربية واضحة وسهلة القراءة.
+- الالتزام بحجم خط كبير ومناسب للطالب، مع تمييز العناوين بأحجام أكبر.
+- توفير تباعد مناسب بين الأسطر والفقرات والأسئلة.
+- تجنب الخلفيات المزدحمة والزخارف التي تشتت الانتباه.
+- استخدام الصور والرموز التوضيحية المناسبة عندما تساعد على فهم المعلومة.
+- مراعاة مستوى الطالب الفعلي وفق خطته التربوية الفردية.
+- عدم التضحية بوضوح المحتوى من أجل الزخرفة أو التصميم.
+
+### 4. سهولة استخدام المذكرة من قِبل ولي الأمر
+
+- يجب أن تكون المذكرة مفهومة ومنظمة بحيث يستطيع ولي الأمر استخدامها دون الحاجة إلى شرح إضافي من المعلم.
+- تقديم شرح مبسط ومباشر يناسب مستوى الطالب.
+- وضع أمثلة توضيحية محلولة قبل التدريبات.
+- ترتيب التدريبات من السهل إلى الأصعب وفق مستوى الطالب.
+- توضيح المطلوب من الطالب في كل نشاط بصورة مباشرة.
+- استخدام عبارات تشجيعية مناسبة تعزز دافعية الطالب وثقته بنفسه.
+
+### 5. جودة الطباعة والإخراج النهائي
+
+- اعتماد مقاس A4 لجميع صفحات المذكرة.
+- ضبط الهوامش والإطارات بحيث لا يتم قص أي محتوى عند الطباعة.
+- التأكد من وضوح النصوص والصور والجداول بعد الطباعة.
+- مراعاة أن تكون المذكرة اقتصادية في الطباعة، مع عدم استخدام خلفيات ملونة كثيفة دون ضرورة.
+- المحافظة على تناسق التصميم بين جميع الصفحات.
+- التأكد من عدم وجود صفحات مشوهة أو عناوين منفصلة أو عناصر متداخلة.
+
+### 6. إلزامية تطبيق معايير التصميم
+
+تُطبق هذه المعايير على جميع المذكرات التعليمية دون استثناء، بغض النظر عن المادة أو الصف أو مستوى الطالب.
+
+لا يجوز إنتاج مذكرة بتنسيق نصي تقليدي أو صفحات بيضاء غير منظمة أو مجرد عناوين وأسئلة متتابعة دون إخراج فني مناسب.
+
+يجب إجراء مراجعة نهائية للمذكرة بعد إنشائها للتأكد من:
+
+1. جودة التصميم والإطار الخارجي لجميع الصفحات.
+2. تناسق الألوان والخطوط والعناوين.
+3. وضوح المحتوى وسهولة قراءته.
+4. سلامة توزيع النصوص والصور والجداول.
+5. صلاحية الملف للطباعة والاستخدام المنزلي.
+
+**معيار القبول النهائي:** يجب أن تبدو المذكرة ككتاب تعليمي مدرسي منظم وجذاب، وليس كمستند Word عادي تم تجميع النصوص والأسئلة بداخله.
+
+**ملاحظة تنفيذية:** نفّذ الإطار الخارجي بخاصية حدود الصفحة (Page Borders) في Word حتى يظهر في جميع الصفحات دون زيادة حجم الملف، ونفّذ المربعات والأقسام الملونة بحدود وتظليل خفيف للجداول والفقرات، لا بصور. وتبقى أنواع الخطوط وأحجامها كما في البند السابع.
+
 # سابعاً: وضوح الخط وسهولة القراءة وتقليل حجم الملفات
 
 هذه التعليمات إلزامية ويجب تطبيقها على المذكرة التعليمية والاختبار والتدريبات وجميع الملفات الناتجة.
@@ -649,6 +723,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - صحة المعلومات.
 - ملاءمة الشرح لمستوى الطلبة.
 - وجود تدريب على الاختبار في النهاية.
+- تطبيق معايير التصميم والإخراج الفني (البند السادس)، ومنها الإطار الخارجي لجميع الصفحات.
 - وضوح الخط وحجمه.
 - سهولة القراءة والطباعة.
 - مناسبة حجم الملف للرفع على المنصة.
@@ -694,6 +769,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - تشمل جميع الموضوعات والأهداف.
 - تتضمن التدريبات والأنشطة.
 - تتضمن في نهايتها تدريباً على اختبار نهاية الفصل.
+- بتصميم وإخراج فني يجعلها ككتاب مدرسي منظم وجذاب، وبإطار لجميع الصفحات (البند السادس).
 - بخط واضح وكبير ومناسب لطلبة أصحاب الهمم (Arial أو Tahoma للعربية، وArial أو Calibri للإنجليزية).
 - بحجم ملف صغير ومناسب للرفع على منصة دعم.
 
@@ -943,6 +1019,80 @@ Rules for the notes:
 - Contain no topics outside the plan.
 - Be organised, attractive, and easy to read and print.
 - Use suitable pictures and illustrations when needed.
+
+## Mandatory section: design and layout standards for the study notes
+
+Treat the study notes as a small textbook for the student and the parent, not just a text file holding information and questions.
+
+**Goal:** produce professional, visually attractive study notes that suit printing and home use and help the parent teach the content to the student easily, taking individual differences and the needs of special education students into account.
+
+### 1. Visual identity and general layout
+
+- Design an elegant, consistent outer border for every page of the notes, not only the cover.
+- Use one consistent visual identity across all pages.
+- Use calm, harmonious colours that are easy on the eyes; a distinctive colour may be given to each unit or topic.
+- Design a professional cover with the subject name, grade, the title of the notes and the semester.
+- Use clear, visually distinct main headings and subheadings.
+- Use boxes and organised sections to set apart important information, definitions, rules and examples.
+- Add page numbers and a formatted header and footer where needed.
+
+### 2. Formatting the learning content
+
+- Divide the notes into ordered, sequential units and lessons.
+- Present each lesson clearly, starting with the lesson title and the learning objective.
+- Highlight key concepts and important information in distinct frames or boxes.
+- Format worked examples separately from the exercises.
+- Use tables, illustrations and learning icons where needed.
+- Leave suitable space for answers, writing and practice.
+- Avoid crowding information or long texts on one page.
+- Do not leave large empty spaces caused by poor distribution of the content.
+- As far as possible, do not split a question from its options, or an example from its explanation, across two pages.
+
+### 3. Meeting the needs of special education students
+
+- Use clear, easy-to-read fonts.
+- Keep a large font size suited to the student, with headings set apart in larger sizes.
+- Provide suitable spacing between lines, paragraphs and questions.
+- Avoid busy backgrounds and decorations that distract attention.
+- Use suitable pictures and symbols when they help understanding.
+- Match the student's actual level according to the individual education plan.
+- Never sacrifice clarity of content for decoration or design.
+
+### 4. Easy use by the parent
+
+- The notes must be clear and organised so the parent can use them without extra explanation from the teacher.
+- Give a simple, direct explanation suited to the student's level.
+- Put worked examples before the exercises.
+- Order the exercises from easy to harder according to the student's level.
+- State directly what the student must do in each activity.
+- Use suitable words of encouragement that build the student's motivation and confidence.
+
+### 5. Print quality and final output
+
+- Use A4 for every page of the notes.
+- Set margins and borders so no content is cut off when printing.
+- Make sure texts, pictures and tables are clear after printing.
+- Keep the notes economical to print, without dense coloured backgrounds unless needed.
+- Keep the design consistent across all pages.
+- Make sure there are no distorted pages, detached headings or overlapping elements.
+
+### 6. These design standards are mandatory
+
+These standards apply to all study notes without exception, whatever the subject, grade or student level.
+
+Do not produce notes as plain text, unorganised white pages, or just headings and questions one after another without suitable layout.
+
+After creating the notes, do a final review to check:
+
+1. The quality of the design and of the outer border on every page.
+2. Consistent colours, fonts and headings.
+3. Clear, easy-to-read content.
+4. Sound placement of texts, pictures and tables.
+5. That the file is fit for printing and home use.
+
+**Final acceptance standard:** the notes must look like an organised, attractive school textbook, not an ordinary Word document with texts and questions gathered in it.
+
+**Implementation note:** make the outer border with Word's Page Borders feature so it appears on every page without increasing the file size, and make the boxes and coloured sections with borders and light shading on tables and paragraphs, not with images. Font types and sizes stay as set in section 7.
 
 # 7. Clear fonts, easy reading and smaller files
 
@@ -1300,6 +1450,7 @@ Before delivering the files, carry out a full review that includes:
 - The information is correct.
 - The explanations suit the students' level.
 - There is exam practice at the end.
+- The design and layout standards (section 6) are applied, including the outer border on every page.
 - The font is clear and large enough.
 - The notes are easy to read and print.
 - The file size is suitable for uploading to the platform.
@@ -1345,6 +1496,7 @@ I want 4 separate files delivered:
 - Covers all topics and objectives.
 - Includes the exercises and activities.
 - Ends with end-of-semester exam practice.
+- Designed and laid out like an organised, attractive school textbook, with a border on every page (section 6).
 - A large, clear font suitable for students of determination (Arial or Tahoma for Arabic, Arial or Calibri for English).
 - A small file size suitable for uploading to the Daam platform.
 
@@ -1608,6 +1760,80 @@ I want 4 separate files delivered:
 - تكون منظمة وجذابة وسهلة القراءة والطباعة.
 - تستخدم صوراً ورسومات توضيحية مناسبة عند الحاجة.
 
+## قسم إلزامي: معايير التصميم والإخراج الفني للمذكرات التعليمية
+
+يجب التعامل مع المذكرة التعليمية باعتبارها كتابًا تعليميًا مصغرًا موجّهًا للطالب وولي الأمر، وليست مجرد ملف نصي يحتوي على معلومات وأسئلة.
+
+**الهدف:** إنتاج مذكرة تعليمية احترافية وجذابة بصريًا، تصلح للطباعة والاستخدام المنزلي، وتساعد ولي الأمر على تدريس المحتوى للطالب بسهولة، مع مراعاة الفروق الفردية واحتياجات طلاب التربية الخاصة.
+
+### 1. الهوية البصرية والتنسيق العام
+
+- تصميم إطار خارجي أنيق ومتناسق لجميع صفحات المذكرة، وليس صفحة الغلاف فقط.
+- اعتماد هوية بصرية موحدة لجميع صفحات المذكرة.
+- استخدام ألوان هادئة ومتناسقة ومريحة للعين، مع إمكانية تخصيص لون مميز لكل وحدة أو موضوع.
+- تصميم غلاف احترافي يتضمن اسم المادة، الصف الدراسي، عنوان المذكرة، والفصل الدراسي.
+- وضع عناوين رئيسية وفرعية واضحة ومميزة بصريًا.
+- استخدام مربعات وأقسام منظمة لتمييز المعلومات المهمة والتعريفات والقواعد والأمثلة.
+- إضافة ترقيم للصفحات وترويسة وتذييل منسقين عند الحاجة.
+
+### 2. تنسيق المحتوى التعليمي
+
+- تقسيم المذكرة إلى وحدات ودروس مرتبة ومتسلسلة.
+- تقديم كل درس بطريقة واضحة تبدأ بعنوان الدرس والهدف التعليمي.
+- إبراز المفاهيم الأساسية والمعلومات المهمة داخل إطارات أو مربعات مميزة.
+- تنسيق الأمثلة المحلولة بصورة منفصلة عن التدريبات.
+- استخدام الجداول والرسوم التوضيحية والأيقونات التعليمية عند الحاجة.
+- ترك مساحات مناسبة للإجابة والكتابة والتدريب.
+- تجنب تكديس المعلومات أو وضع نصوص طويلة في صفحة واحدة.
+- عدم ترك مساحات فارغة كبيرة ناتجة عن سوء توزيع المحتوى.
+- عدم فصل السؤال عن خياراته أو المثال عن شرحه بين صفحتين قدر الإمكان.
+
+### 3. مراعاة خصائص طلاب التربية الخاصة
+
+- استخدام خطوط عربية واضحة وسهلة القراءة.
+- الالتزام بحجم خط كبير ومناسب للطالب، مع تمييز العناوين بأحجام أكبر.
+- توفير تباعد مناسب بين الأسطر والفقرات والأسئلة.
+- تجنب الخلفيات المزدحمة والزخارف التي تشتت الانتباه.
+- استخدام الصور والرموز التوضيحية المناسبة عندما تساعد على فهم المعلومة.
+- مراعاة مستوى الطالب الفعلي وفق خطته التربوية الفردية.
+- عدم التضحية بوضوح المحتوى من أجل الزخرفة أو التصميم.
+
+### 4. سهولة استخدام المذكرة من قِبل ولي الأمر
+
+- يجب أن تكون المذكرة مفهومة ومنظمة بحيث يستطيع ولي الأمر استخدامها دون الحاجة إلى شرح إضافي من المعلم.
+- تقديم شرح مبسط ومباشر يناسب مستوى الطالب.
+- وضع أمثلة توضيحية محلولة قبل التدريبات.
+- ترتيب التدريبات من السهل إلى الأصعب وفق مستوى الطالب.
+- توضيح المطلوب من الطالب في كل نشاط بصورة مباشرة.
+- استخدام عبارات تشجيعية مناسبة تعزز دافعية الطالب وثقته بنفسه.
+
+### 5. جودة الطباعة والإخراج النهائي
+
+- اعتماد مقاس A4 لجميع صفحات المذكرة.
+- ضبط الهوامش والإطارات بحيث لا يتم قص أي محتوى عند الطباعة.
+- التأكد من وضوح النصوص والصور والجداول بعد الطباعة.
+- مراعاة أن تكون المذكرة اقتصادية في الطباعة، مع عدم استخدام خلفيات ملونة كثيفة دون ضرورة.
+- المحافظة على تناسق التصميم بين جميع الصفحات.
+- التأكد من عدم وجود صفحات مشوهة أو عناوين منفصلة أو عناصر متداخلة.
+
+### 6. إلزامية تطبيق معايير التصميم
+
+تُطبق هذه المعايير على جميع المذكرات التعليمية دون استثناء، بغض النظر عن المادة أو الصف أو مستوى الطالب.
+
+لا يجوز إنتاج مذكرة بتنسيق نصي تقليدي أو صفحات بيضاء غير منظمة أو مجرد عناوين وأسئلة متتابعة دون إخراج فني مناسب.
+
+يجب إجراء مراجعة نهائية للمذكرة بعد إنشائها للتأكد من:
+
+1. جودة التصميم والإطار الخارجي لجميع الصفحات.
+2. تناسق الألوان والخطوط والعناوين.
+3. وضوح المحتوى وسهولة قراءته.
+4. سلامة توزيع النصوص والصور والجداول.
+5. صلاحية الملف للطباعة والاستخدام المنزلي.
+
+**معيار القبول النهائي:** يجب أن تبدو المذكرة ككتاب تعليمي مدرسي منظم وجذاب، وليس كمستند Word عادي تم تجميع النصوص والأسئلة بداخله.
+
+**ملاحظة تنفيذية:** نفّذ الإطار الخارجي بخاصية حدود الصفحة (Page Borders) في Word حتى يظهر في جميع الصفحات دون زيادة حجم الملف، ونفّذ المربعات والأقسام الملونة بحدود وتظليل خفيف للجداول والفقرات، لا بصور. وتبقى أنواع الخطوط وأحجامها كما في البند السابع.
+
 # سابعاً: وضوح الخط وسهولة القراءة وتقليل حجم الملفات
 
 هذه التعليمات إلزامية ويجب تطبيقها على المذكرة التعليمية والاختبار والتدريبات وجميع الملفات الناتجة.
@@ -1964,6 +2190,7 @@ I want 4 separate files delivered:
 - صحة المعلومات.
 - ملاءمة الشرح لمستوى الطلبة.
 - وجود تدريب على الاختبار في النهاية.
+- تطبيق معايير التصميم والإخراج الفني (البند السادس)، ومنها الإطار الخارجي لجميع الصفحات.
 - وضوح الخط وحجمه.
 - سهولة القراءة والطباعة.
 - مناسبة حجم الملف للرفع على المنصة.
@@ -2009,6 +2236,7 @@ I want 4 separate files delivered:
 - تشمل جميع الموضوعات والأهداف.
 - تتضمن التدريبات والأنشطة.
 - تتضمن في نهايتها تدريباً على اختبار نهاية الفصل.
+- بتصميم وإخراج فني يجعلها ككتاب مدرسي منظم وجذاب، وبإطار لجميع الصفحات (البند السادس).
 - بخط واضح وكبير ومناسب لطلبة أصحاب الهمم (Arial أو Tahoma للعربية، وArial أو Calibri للإنجليزية).
 - بحجم ملف صغير ومناسب للرفع على منصة دعم.
 
@@ -2257,6 +2485,80 @@ Rules for the notes:
 - Contain no topics outside the plan.
 - Be organised, attractive, and easy to read and print.
 - Use suitable pictures and illustrations when needed.
+
+## Mandatory section: design and layout standards for the study notes
+
+Treat the study notes as a small textbook for the student and the parent, not just a text file holding information and questions.
+
+**Goal:** produce professional, visually attractive study notes that suit printing and home use and help the parent teach the content to the student easily, taking individual differences and the needs of special education students into account.
+
+### 1. Visual identity and general layout
+
+- Design an elegant, consistent outer border for every page of the notes, not only the cover.
+- Use one consistent visual identity across all pages.
+- Use calm, harmonious colours that are easy on the eyes; a distinctive colour may be given to each unit or topic.
+- Design a professional cover with the subject name, grade, the title of the notes and the semester.
+- Use clear, visually distinct main headings and subheadings.
+- Use boxes and organised sections to set apart important information, definitions, rules and examples.
+- Add page numbers and a formatted header and footer where needed.
+
+### 2. Formatting the learning content
+
+- Divide the notes into ordered, sequential units and lessons.
+- Present each lesson clearly, starting with the lesson title and the learning objective.
+- Highlight key concepts and important information in distinct frames or boxes.
+- Format worked examples separately from the exercises.
+- Use tables, illustrations and learning icons where needed.
+- Leave suitable space for answers, writing and practice.
+- Avoid crowding information or long texts on one page.
+- Do not leave large empty spaces caused by poor distribution of the content.
+- As far as possible, do not split a question from its options, or an example from its explanation, across two pages.
+
+### 3. Meeting the needs of special education students
+
+- Use clear, easy-to-read fonts.
+- Keep a large font size suited to the student, with headings set apart in larger sizes.
+- Provide suitable spacing between lines, paragraphs and questions.
+- Avoid busy backgrounds and decorations that distract attention.
+- Use suitable pictures and symbols when they help understanding.
+- Match the student's actual level according to the individual education plan.
+- Never sacrifice clarity of content for decoration or design.
+
+### 4. Easy use by the parent
+
+- The notes must be clear and organised so the parent can use them without extra explanation from the teacher.
+- Give a simple, direct explanation suited to the student's level.
+- Put worked examples before the exercises.
+- Order the exercises from easy to harder according to the student's level.
+- State directly what the student must do in each activity.
+- Use suitable words of encouragement that build the student's motivation and confidence.
+
+### 5. Print quality and final output
+
+- Use A4 for every page of the notes.
+- Set margins and borders so no content is cut off when printing.
+- Make sure texts, pictures and tables are clear after printing.
+- Keep the notes economical to print, without dense coloured backgrounds unless needed.
+- Keep the design consistent across all pages.
+- Make sure there are no distorted pages, detached headings or overlapping elements.
+
+### 6. These design standards are mandatory
+
+These standards apply to all study notes without exception, whatever the subject, grade or student level.
+
+Do not produce notes as plain text, unorganised white pages, or just headings and questions one after another without suitable layout.
+
+After creating the notes, do a final review to check:
+
+1. The quality of the design and of the outer border on every page.
+2. Consistent colours, fonts and headings.
+3. Clear, easy-to-read content.
+4. Sound placement of texts, pictures and tables.
+5. That the file is fit for printing and home use.
+
+**Final acceptance standard:** the notes must look like an organised, attractive school textbook, not an ordinary Word document with texts and questions gathered in it.
+
+**Implementation note:** make the outer border with Word's Page Borders feature so it appears on every page without increasing the file size, and make the boxes and coloured sections with borders and light shading on tables and paragraphs, not with images. Font types and sizes stay as set in section 7.
 
 # 7. Clear fonts, easy reading and smaller files
 
@@ -2614,6 +2916,7 @@ Before delivering the files, carry out a full review that includes:
 - The information is correct.
 - The explanations suit the students' level.
 - There is exam practice at the end.
+- The design and layout standards (section 6) are applied, including the outer border on every page.
 - The font is clear and large enough.
 - The notes are easy to read and print.
 - The file size is suitable for uploading to the platform.
@@ -2659,6 +2962,7 @@ I want 4 separate files delivered:
 - Covers all topics and objectives.
 - Includes the exercises and activities.
 - Ends with end-of-semester exam practice.
+- Designed and laid out like an organised, attractive school textbook, with a border on every page (section 6).
 - A large, clear font suitable for students of determination (Arial or Tahoma for Arabic, Arial or Calibri for English).
 - A small file size suitable for uploading to the Daam platform.
 
