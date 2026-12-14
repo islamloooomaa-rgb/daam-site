@@ -442,7 +442,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 5. **عنوان الجزء في كل شريحة:** «الجزء: الموضوعي» لشرائح الاختيار من متعدد، و«الجزء: المقالي» لشرائح الأنواع الأخرى.
 6. **عبارة «لكل مفردة … درجات» في كل شريحة:** اكتب الدرجة الصحيحة لأسئلة تلك الشريحة وفق توزيعك. القيمة الموجودة في القالب (5 درجات) مثال فقط، ولا تصلح دائماً؛ فمثلاً في الحلقة الأولى 15 سؤالاً × 5 = 75 فقط. إذا اختلفت درجات الأسئلة داخل الشريحة الواحدة، اكتب درجة كل سؤال بجواره.
 7. تحقق في النهاية من أن مجموع درجات الأسئلة يساوي 75 للجزء الموضوعي و25 للجزء المقالي، وأن ذلك مطابق لجدول الدرجات في الغلاف ولنموذج الإجابة.
-8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في القالب.
+8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في تصميم القالب، وتُكتب بقية شرائح الأسئلة بالإنجليزية وفق البند الثاني عشر.
 
 البنود 4 و5 و7 أعلاه خاصة باختبار نهاية الفصل؛ للاختبارين التكوينيين انظر البند العاشر.
 
@@ -570,19 +570,27 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 
 - لا تجعل قسم الكتابة يعتمد بالكامل على كتابة جمل حرة؛ نوّع بين التتبع والنسخ والإكمال والترتيب والكتابة المستقلة حسب مستوى الطالب.
 
+## لغة الورقة الاختبارية في اللغة الإنجليزية (لجميع الاختبارات)
+
+- **جميع شرائح الاختبار بعد الغلاف باللغة الإنجليزية فقط**: نصوص الأسئلة، والتعليمات، والبدائل، وعناوين الأجزاء (Reading وWriting)، وأرقام الأسئلة، وعبارات الدرجات. مثلاً: «Q1» بدل «س 1»، و«Each item: 2 marks» بدل «لكل مفردة … درجات».
+- لا تكتب أي كلمة عربية في شرائح الأسئلة. النصوص العربية الثابتة في هذه الشرائح تُكتب بالإنجليزية في مكانها، مع الإبقاء على خطها وحجمها ومكانها.
+- **الغلاف (الشريحة الأولى) فقط** يبقى بالعربية كما هو في القالب، مع تعديل قيمه كالمعتاد.
+- **نموذج الإجابة** في الشريحة الأخيرة بالإنجليزية أيضاً، بعنوان «Answer Key – Teacher Only – Not for students»، مع إبقاء اسم المدرسة وشعارها كما في القالب.
+- ينطبق ذلك على اختبار نهاية الفصل والاختبارين التكوينيين.
+
 ## اختبار نهاية الفصل في اللغة الإنجليزية
 
 - استخدم صوراً تعليمية مناسبة عند الحاجة، خاصة في أسئلة المفردات والفهم والكتابة.
-- الدرجات: **Reading = 75** و**Writing = 25**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
-- عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في القالب.
+- الدرجات: **Reading = 60** و**Writing = 40**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
+- عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في تصميم القالب.
 - نموذج الإجابة في الشريحة الأخيرة يذكر لكل سؤال قسمه (Reading أو Writing)، ولأسئلة الكتابة المفتوحة عناصر الإجابة المقبولة.
 
 ## الاختباران التكوينيان في اللغة الإنجليزية
 
 - يتكون كل منهما أيضاً من **Reading** و**Writing** بنفس الأنماط أعلاه، مع قطعة قراءة قصيرة جداً خاصة بكل اختبار.
 - الاختبار التكويني الأول يغطي النصف الأول من خطة الطالب، والثاني يغطي النصف الثاني.
-- **20 سؤالاً أو مفردة، من 20 درجة**، لكل مفردة درجة واحدة: **Reading = 15** و**Writing = 5**.
-- جدول الدرجات في الغلاف: Reading 15، Writing 5، والمجموع 20، وعناوين الشرائح Reading وWriting.
+- **20 سؤالاً أو مفردة، من 20 درجة**، لكل مفردة درجة واحدة: **Reading = 12** و**Writing = 8**.
+- جدول الدرجات في الغلاف: Reading 12، Writing 8، والمجموع 20، وعناوين الشرائح Reading وWriting.
 
 ## مذكرة اللغة الإنجليزية
 
@@ -616,8 +624,8 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
    - في ملء الفراغ: الإجابة المطلوبة لكل فراغ ودرجته.
    - في الإجابة القصيرة: عناصر الإجابة المقبولة بإيجاز ودرجة كل عنصر.
 4. **ملخص الدرجات:** حسب نوع الاختبار:
-   - اختبار نهاية الفصل: الجزء الموضوعي 75، والجزء المقالي 25، والمجموع 100 (وفي اللغة الإنجليزية: Reading 75 وWriting 25).
-   - الاختبار التكويني: الجزء الموضوعي 20، والمجموع 20 (وفي اللغة الإنجليزية: Reading 15 وWriting 5، والمجموع 20).
+   - اختبار نهاية الفصل: الجزء الموضوعي 75، والجزء المقالي 25، والمجموع 100 (وفي اللغة الإنجليزية: Reading 60 وWriting 40).
+   - الاختبار التكويني: الجزء الموضوعي 20، والمجموع 20 (وفي اللغة الإنجليزية: Reading 12 وWriting 8، والمجموع 20).
 5. **التوقيعات:** خانات لاسم وتوقيع معلم المادة، ومعلم التربية الخاصة (المراجعة)، والتاريخ.
 
 ضوابط الورقة الواحدة:
@@ -649,7 +657,7 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 
 - الالتزام بعدد الأسئلة المحدد للحلقة (أو للاختبار التكويني).
 - الالتزام بأنواع الأسئلة المحددة (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
-- الالتزام بنسبة 75% من الدرجات للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: Reading 75 وWriting 25).
+- الالتزام بنسبة 75% من الدرجات للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: Reading 60 وWriting 40).
 - صحة توزيع الدرجات ومجموعها (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - وضوح درجة كل سؤال وكل مفردة.
 - استخدام الأرقام الإنجليزية فقط.
@@ -1085,7 +1093,7 @@ The school template contains sample values that must be changed (without changin
 5. **Part heading on each slide:** "الجزء: الموضوعي" (objective part) for multiple-choice slides and "الجزء: المقالي" (written part) for slides with the other types.
 6. **"لكل مفردة … درجات" (marks per item) on each slide:** write the correct mark for that slide's questions according to your distribution. The value in the template (5 marks) is only an example and does not always fit; for example, in Cycle 1, 15 questions × 5 = only 75. If questions on one slide carry different marks, write each question's mark next to it.
 7. Finally, check that the question marks add up to 75 for the objective part and 25 for the written part, matching the marks table on the cover and the answer key.
-8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template.
+8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template's design; the rest of the question slides are written in English as set out in section 12.
 
 Items 4, 5 and 7 above are for the end-of-semester exam; for the formative exams see section 10.
 
@@ -1213,19 +1221,27 @@ Build the writing section on varied activities chosen according to the skills ta
 
 - Do not base the writing section entirely on free sentence writing; vary tracing, copying, completing, rearranging and independent writing according to the student's level.
 
+## Language of the English exam paper (all exams)
+
+- **Every exam slide after the cover is in English only**: question texts, instructions, options, part headings (Reading and Writing), question numbers and mark wording. For example: "Q1" instead of "س 1", and "Each item: 2 marks" instead of "لكل مفردة … درجات".
+- Write no Arabic word on the question slides. Fixed Arabic texts on these slides are written in English in their place, keeping their font, size and position.
+- **Only the cover (first slide)** stays in Arabic as it is in the template, with its values updated as usual.
+- **The answer key** on the last slide is in English too, titled "Answer Key – Teacher Only – Not for students", keeping the school name and logo as in the template.
+- This applies to the end-of-semester exam and both formative exams.
+
 ## The English end-of-semester exam
 
 - Use suitable educational pictures when needed, especially in vocabulary, comprehension and writing questions.
-- Marks: **Reading = 75** and **Writing = 25**, total 100, shown in the cover marks table as Reading and Writing.
-- Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template.
+- Marks: **Reading = 60** and **Writing = 40**, total 100, shown in the cover marks table as Reading and Writing.
+- Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template's design.
 - The answer key on the last slide states each question's section (Reading or Writing) and, for open writing questions, the acceptable answer elements.
 
 ## English formative exams
 
 - Each one is also made of **Reading** and **Writing** with the same patterns above, with its own very short reading passage.
 - Formative exam 1 covers the first half of the student's plan, and formative exam 2 the second half.
-- **20 questions or items, out of 20 marks**, one mark per item: **Reading = 15** and **Writing = 5**.
-- Marks table on the cover: Reading 15, Writing 5, total 20; slide headings Reading and Writing.
+- **20 questions or items, out of 20 marks**, one mark per item: **Reading = 12** and **Writing = 8**.
+- Marks table on the cover: Reading 12, Writing 8, total 20; slide headings Reading and Writing.
 
 ## English study notes
 
@@ -1259,8 +1275,8 @@ The answer key is an official document and must fit **on a single slide** of the
    - Fill in the blank: the required answer for each blank and its mark.
    - Short answer: the acceptable answer elements, briefly, and the mark of each element.
 4. **Marks summary:** by exam type:
-   - End-of-semester exam: objective part 75, written part 25, total 100 (for English: Reading 75 and Writing 25).
-   - Formative exam: objective part 20, total 20 (for English: Reading 15 and Writing 5, total 20).
+   - End-of-semester exam: objective part 75, written part 25, total 100 (for English: Reading 60 and Writing 40).
+   - Formative exam: objective part 20, total 20 (for English: Reading 12 and Writing 8, total 20).
 5. **Signatures:** boxes for the name and signature of the subject teacher, the special education teacher (review), and the date.
 
 One-page rules:
@@ -1292,7 +1308,7 @@ Before delivering the files, carry out a full review that includes:
 
 - The number of questions set for the cycle (or for the formative exam) is respected.
 - The question types set are respected (except English: see section 12).
-- Multiple choice makes up 75% of the marks in the end-of-semester exam (except English: Reading 75 and Writing 25).
+- Multiple choice makes up 75% of the marks in the end-of-semester exam (except English: Reading 60 and Writing 40).
 - The marks and their total are correct (100 for the end-of-semester exam, 20 for a formative exam).
 - Each question's and item's mark is clear.
 - Only English numerals are used.
@@ -1741,7 +1757,7 @@ I want 4 separate files delivered:
 5. **عنوان الجزء في كل شريحة:** «الجزء: الموضوعي» لشرائح الاختيار من متعدد، و«الجزء: المقالي» لشرائح الأنواع الأخرى.
 6. **عبارة «لكل مفردة … درجات» في كل شريحة:** اكتب الدرجة الصحيحة لأسئلة تلك الشريحة وفق توزيعك. القيمة الموجودة في القالب (5 درجات) مثال فقط، ولا تصلح دائماً؛ فمثلاً في الحلقة الأولى 15 سؤالاً × 5 = 75 فقط. إذا اختلفت درجات الأسئلة داخل الشريحة الواحدة، اكتب درجة كل سؤال بجواره.
 7. تحقق في النهاية من أن مجموع درجات الأسئلة يساوي 75 للجزء الموضوعي و25 للجزء المقالي، وأن ذلك مطابق لجدول الدرجات في الغلاف ولنموذج الإجابة.
-8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في القالب.
+8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في تصميم القالب، وتُكتب بقية شرائح الأسئلة بالإنجليزية وفق البند الثاني عشر.
 
 البنود 4 و5 و7 أعلاه خاصة باختبار نهاية الفصل؛ للاختبارين التكوينيين انظر البند العاشر.
 
@@ -1869,19 +1885,27 @@ I want 4 separate files delivered:
 
 - لا تجعل قسم الكتابة يعتمد بالكامل على كتابة جمل حرة؛ نوّع بين التتبع والنسخ والإكمال والترتيب والكتابة المستقلة حسب مستوى الطالب.
 
+## لغة الورقة الاختبارية في اللغة الإنجليزية (لجميع الاختبارات)
+
+- **جميع شرائح الاختبار بعد الغلاف باللغة الإنجليزية فقط**: نصوص الأسئلة، والتعليمات، والبدائل، وعناوين الأجزاء (Reading وWriting)، وأرقام الأسئلة، وعبارات الدرجات. مثلاً: «Q1» بدل «س 1»، و«Each item: 2 marks» بدل «لكل مفردة … درجات».
+- لا تكتب أي كلمة عربية في شرائح الأسئلة. النصوص العربية الثابتة في هذه الشرائح تُكتب بالإنجليزية في مكانها، مع الإبقاء على خطها وحجمها ومكانها.
+- **الغلاف (الشريحة الأولى) فقط** يبقى بالعربية كما هو في القالب، مع تعديل قيمه كالمعتاد.
+- **نموذج الإجابة** في الشريحة الأخيرة بالإنجليزية أيضاً، بعنوان «Answer Key – Teacher Only – Not for students»، مع إبقاء اسم المدرسة وشعارها كما في القالب.
+- ينطبق ذلك على اختبار نهاية الفصل والاختبارين التكوينيين.
+
 ## اختبار نهاية الفصل في اللغة الإنجليزية
 
 - استخدم صوراً تعليمية مناسبة عند الحاجة، خاصة في أسئلة المفردات والفهم والكتابة.
-- الدرجات: **Reading = 75** و**Writing = 25**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
-- عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في القالب.
+- الدرجات: **Reading = 60** و**Writing = 40**، والمجموع 100، ويظهر ذلك في جدول الدرجات في الغلاف بالمسميين Reading وWriting.
+- عناوين الأجزاء في الشرائح: **Reading** بدل «الجزء: الموضوعي»، و**Writing** بدل «الجزء: المقالي»، دون أي تعديل آخر في تصميم القالب.
 - نموذج الإجابة في الشريحة الأخيرة يذكر لكل سؤال قسمه (Reading أو Writing)، ولأسئلة الكتابة المفتوحة عناصر الإجابة المقبولة.
 
 ## الاختباران التكوينيان في اللغة الإنجليزية
 
 - يتكون كل منهما أيضاً من **Reading** و**Writing** بنفس الأنماط أعلاه، مع قطعة قراءة قصيرة جداً خاصة بكل اختبار.
 - الاختبار التكويني الأول يغطي النصف الأول من خطة الطالب، والثاني يغطي النصف الثاني.
-- **20 سؤالاً أو مفردة، من 20 درجة**، لكل مفردة درجة واحدة: **Reading = 15** و**Writing = 5**.
-- جدول الدرجات في الغلاف: Reading 15، Writing 5، والمجموع 20، وعناوين الشرائح Reading وWriting.
+- **20 سؤالاً أو مفردة، من 20 درجة**، لكل مفردة درجة واحدة: **Reading = 12** و**Writing = 8**.
+- جدول الدرجات في الغلاف: Reading 12، Writing 8، والمجموع 20، وعناوين الشرائح Reading وWriting.
 
 ## مذكرة اللغة الإنجليزية
 
@@ -1915,8 +1939,8 @@ I want 4 separate files delivered:
    - في ملء الفراغ: الإجابة المطلوبة لكل فراغ ودرجته.
    - في الإجابة القصيرة: عناصر الإجابة المقبولة بإيجاز ودرجة كل عنصر.
 4. **ملخص الدرجات:** حسب نوع الاختبار:
-   - اختبار نهاية الفصل: الجزء الموضوعي 75، والجزء المقالي 25، والمجموع 100 (وفي اللغة الإنجليزية: Reading 75 وWriting 25).
-   - الاختبار التكويني: الجزء الموضوعي 20، والمجموع 20 (وفي اللغة الإنجليزية: Reading 15 وWriting 5، والمجموع 20).
+   - اختبار نهاية الفصل: الجزء الموضوعي 75، والجزء المقالي 25، والمجموع 100 (وفي اللغة الإنجليزية: Reading 60 وWriting 40).
+   - الاختبار التكويني: الجزء الموضوعي 20، والمجموع 20 (وفي اللغة الإنجليزية: Reading 12 وWriting 8، والمجموع 20).
 5. **التوقيعات:** خانات لاسم وتوقيع معلم المادة، ومعلم التربية الخاصة (المراجعة)، والتاريخ.
 
 ضوابط الورقة الواحدة:
@@ -1948,7 +1972,7 @@ I want 4 separate files delivered:
 
 - الالتزام بعدد الأسئلة المحدد للحلقة (أو للاختبار التكويني).
 - الالتزام بأنواع الأسئلة المحددة (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
-- الالتزام بنسبة 75% من الدرجات للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: Reading 75 وWriting 25).
+- الالتزام بنسبة 75% من الدرجات للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: Reading 60 وWriting 40).
 - صحة توزيع الدرجات ومجموعها (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - وضوح درجة كل سؤال وكل مفردة.
 - استخدام الأرقام الإنجليزية فقط.
@@ -2383,7 +2407,7 @@ The school template contains sample values that must be changed (without changin
 5. **Part heading on each slide:** "الجزء: الموضوعي" (objective part) for multiple-choice slides and "الجزء: المقالي" (written part) for slides with the other types.
 6. **"لكل مفردة … درجات" (marks per item) on each slide:** write the correct mark for that slide's questions according to your distribution. The value in the template (5 marks) is only an example and does not always fit; for example, in Cycle 1, 15 questions × 5 = only 75. If questions on one slide carry different marks, write each question's mark next to it.
 7. Finally, check that the question marks add up to 75 for the objective part and 25 for the written part, matching the marks table on the cover and the answer key.
-8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template.
+8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template's design; the rest of the question slides are written in English as set out in section 12.
 
 Items 4, 5 and 7 above are for the end-of-semester exam; for the formative exams see section 10.
 
@@ -2511,19 +2535,27 @@ Build the writing section on varied activities chosen according to the skills ta
 
 - Do not base the writing section entirely on free sentence writing; vary tracing, copying, completing, rearranging and independent writing according to the student's level.
 
+## Language of the English exam paper (all exams)
+
+- **Every exam slide after the cover is in English only**: question texts, instructions, options, part headings (Reading and Writing), question numbers and mark wording. For example: "Q1" instead of "س 1", and "Each item: 2 marks" instead of "لكل مفردة … درجات".
+- Write no Arabic word on the question slides. Fixed Arabic texts on these slides are written in English in their place, keeping their font, size and position.
+- **Only the cover (first slide)** stays in Arabic as it is in the template, with its values updated as usual.
+- **The answer key** on the last slide is in English too, titled "Answer Key – Teacher Only – Not for students", keeping the school name and logo as in the template.
+- This applies to the end-of-semester exam and both formative exams.
+
 ## The English end-of-semester exam
 
 - Use suitable educational pictures when needed, especially in vocabulary, comprehension and writing questions.
-- Marks: **Reading = 75** and **Writing = 25**, total 100, shown in the cover marks table as Reading and Writing.
-- Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template.
+- Marks: **Reading = 60** and **Writing = 40**, total 100, shown in the cover marks table as Reading and Writing.
+- Part headings on the slides: **Reading** instead of "الجزء: الموضوعي", and **Writing** instead of "الجزء: المقالي", with no other change to the template's design.
 - The answer key on the last slide states each question's section (Reading or Writing) and, for open writing questions, the acceptable answer elements.
 
 ## English formative exams
 
 - Each one is also made of **Reading** and **Writing** with the same patterns above, with its own very short reading passage.
 - Formative exam 1 covers the first half of the student's plan, and formative exam 2 the second half.
-- **20 questions or items, out of 20 marks**, one mark per item: **Reading = 15** and **Writing = 5**.
-- Marks table on the cover: Reading 15, Writing 5, total 20; slide headings Reading and Writing.
+- **20 questions or items, out of 20 marks**, one mark per item: **Reading = 12** and **Writing = 8**.
+- Marks table on the cover: Reading 12, Writing 8, total 20; slide headings Reading and Writing.
 
 ## English study notes
 
@@ -2557,8 +2589,8 @@ The answer key is an official document and must fit **on a single slide** of the
    - Fill in the blank: the required answer for each blank and its mark.
    - Short answer: the acceptable answer elements, briefly, and the mark of each element.
 4. **Marks summary:** by exam type:
-   - End-of-semester exam: objective part 75, written part 25, total 100 (for English: Reading 75 and Writing 25).
-   - Formative exam: objective part 20, total 20 (for English: Reading 15 and Writing 5, total 20).
+   - End-of-semester exam: objective part 75, written part 25, total 100 (for English: Reading 60 and Writing 40).
+   - Formative exam: objective part 20, total 20 (for English: Reading 12 and Writing 8, total 20).
 5. **Signatures:** boxes for the name and signature of the subject teacher, the special education teacher (review), and the date.
 
 One-page rules:
@@ -2590,7 +2622,7 @@ Before delivering the files, carry out a full review that includes:
 
 - The number of questions set for the cycle (or for the formative exam) is respected.
 - The question types set are respected (except English: see section 12).
-- Multiple choice makes up 75% of the marks in the end-of-semester exam (except English: Reading 75 and Writing 25).
+- Multiple choice makes up 75% of the marks in the end-of-semester exam (except English: Reading 60 and Writing 40).
 - The marks and their total are correct (100 for the end-of-semester exam, 20 for a formative exam).
 - Each question's and item's mark is clear.
 - Only English numerals are used.
