@@ -316,7 +316,8 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 1. **مجمع زايد التعليمي – سهيلة**
 2. وتحته: **قسم التربية الخاصة**
 3. عنوان المذكرة، واسم المادة، والصف، والفصل الدراسي، والعام الدراسي.
-4. ثلاث خانات للأسماء:
+4. خانات الأسماء:
+   - **اسم الطالب:** خانة فارغة (..................) يكتب فيها الطالب اسمه.
    - **معلم المادة:** خانة فارغة (..................) يكتب فيها المعلم اسمه.
    - **معلم التربية الخاصة:** حسب الحلقة وجنس الطالب:
      - طالب (ذكر) في الحلقة الثانية أو الثالثة: «معلم التربية الخاصة: أ. إسلام المغبون».
@@ -324,8 +325,8 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
      - طالبة في أي حلقة: «معلمة التربية الخاصة: أ. مروة أبو جاموس».
    - **مديرة المجمع: أ. مريم الغفلي**
 - الحلقة الأولى: الصفوف 1–4، والثانية: الصفوف 5–8، والثالثة: الصفوف 9–12.
-- إذا لم يتضح من الخطة هل الخطة لطالب أم لطالبة، فاسأل المعلم قبل إعداد الغلاف.
-- لا تكتب اسم الطالب في الغلاف (انظر «حماية بيانات الطالب»).
+- إذا لم يتضح من الخطة هل هي لطالب أم لطالبة، فلا تسأل المعلم، واترك خانة معلم التربية الخاصة فارغة: «معلم/ة التربية الخاصة: ..................».
+- لا تكتب أنت اسم الطالب في الغلاف؛ تبقى خانته فارغة (انظر «حماية بيانات الطالب»).
 
 ### 2. تنسيق المحتوى التعليمي
 
@@ -1069,7 +1070,8 @@ Every set of notes has a cover with, from the top, in this order:
 1. **مجمع زايد التعليمي – سهيلة** (Zayed Education Complex – Suhaila)
 2. Below it: **قسم التربية الخاصة** (Special Education Department)
 3. The title of the notes, the subject, grade, semester and school year.
-4. Three name fields:
+4. Name fields:
+   - **Student name:** an empty field (..................) for the student to write their name.
    - **Subject teacher:** an empty field (..................) for the teacher to write their name.
    - **Special education teacher:** by cycle and the student's gender:
      - A boy in cycle 2 or 3: "معلم التربية الخاصة: أ. إسلام المغبون".
@@ -1077,8 +1079,8 @@ Every set of notes has a cover with, from the top, in this order:
      - A girl in any cycle: "معلمة التربية الخاصة: أ. مروة أبو جاموس".
    - **Complex principal:** "مديرة المجمع: أ. مريم الغفلي".
 - Cycle 1: grades 1–4; cycle 2: grades 5–8; cycle 3: grades 9–12.
-- If the plan does not make clear whether the student is a boy or a girl, ask the teacher before preparing the cover.
-- Do not write the student's name on the cover (see "Protecting the student's data").
+- If the plan does not make clear whether the student is a boy or a girl, do not ask the teacher; leave the special education teacher field empty: "معلم/ة التربية الخاصة: ..................".
+- Do not write the student's name on the cover yourself; its field stays empty (see "Protecting the student's data").
 
 ### 2. Formatting the learning content
 
@@ -1835,7 +1837,8 @@ I want 4 separate files delivered:
 1. **مجمع زايد التعليمي – سهيلة**
 2. وتحته: **قسم التربية الخاصة**
 3. عنوان المذكرة، واسم المادة، والصف، والفصل الدراسي، والعام الدراسي.
-4. ثلاث خانات للأسماء:
+4. خانات الأسماء:
+   - **اسم الطالب:** خانة فارغة (..................) يكتب فيها الطالب اسمه.
    - **معلم المادة:** خانة فارغة (..................) يكتب فيها المعلم اسمه.
    - **معلم التربية الخاصة:** حسب الحلقة وجنس الطالب:
      - طالب (ذكر) في الحلقة الثانية أو الثالثة: «معلم التربية الخاصة: أ. إسلام المغبون».
@@ -1843,8 +1846,8 @@ I want 4 separate files delivered:
      - طالبة في أي حلقة: «معلمة التربية الخاصة: أ. مروة أبو جاموس».
    - **مديرة المجمع: أ. مريم الغفلي**
 - الحلقة الأولى: الصفوف 1–4، والثانية: الصفوف 5–8، والثالثة: الصفوف 9–12.
-- إذا لم يتضح من الخطة هل الخطة لطالب أم لطالبة، فاسأل المعلم قبل إعداد الغلاف.
-- لا تكتب اسم الطالب في الغلاف (انظر «حماية بيانات الطالب»).
+- إذا لم يتضح من الخطة هل هي لطالب أم لطالبة، فلا تسأل المعلم، واترك خانة معلم التربية الخاصة فارغة: «معلم/ة التربية الخاصة: ..................».
+- لا تكتب أنت اسم الطالب في الغلاف؛ تبقى خانته فارغة (انظر «حماية بيانات الطالب»).
 
 ### 2. تنسيق المحتوى التعليمي
 
@@ -2587,7 +2590,8 @@ Every set of notes has a cover with, from the top, in this order:
 1. **مجمع زايد التعليمي – سهيلة** (Zayed Education Complex – Suhaila)
 2. Below it: **قسم التربية الخاصة** (Special Education Department)
 3. The title of the notes, the subject, grade, semester and school year.
-4. Three name fields:
+4. Name fields:
+   - **Student name:** an empty field (..................) for the student to write their name.
    - **Subject teacher:** an empty field (..................) for the teacher to write their name.
    - **Special education teacher:** by cycle and the student's gender:
      - A boy in cycle 2 or 3: "معلم التربية الخاصة: أ. إسلام المغبون".
@@ -2595,8 +2599,8 @@ Every set of notes has a cover with, from the top, in this order:
      - A girl in any cycle: "معلمة التربية الخاصة: أ. مروة أبو جاموس".
    - **Complex principal:** "مديرة المجمع: أ. مريم الغفلي".
 - Cycle 1: grades 1–4; cycle 2: grades 5–8; cycle 3: grades 9–12.
-- If the plan does not make clear whether the student is a boy or a girl, ask the teacher before preparing the cover.
-- Do not write the student's name on the cover (see "Protecting the student's data").
+- If the plan does not make clear whether the student is a boy or a girl, do not ask the teacher; leave the special education teacher field empty: "معلم/ة التربية الخاصة: ..................".
+- Do not write the student's name on the cover yourself; its field stays empty (see "Protecting the student's data").
 
 ### 2. Formatting the learning content
 
