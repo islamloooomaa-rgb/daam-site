@@ -546,6 +546,11 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 6. **عبارة «لكل مفردة … درجات» في كل شريحة:** اكتب الدرجة الصحيحة لأسئلة تلك الشريحة وفق توزيعك. القيمة الموجودة في القالب (5 درجات) مثال فقط، ولا تصلح دائماً؛ فمثلاً في الحلقة الأولى 15 سؤالاً × 5 = 75 فقط. إذا اختلفت درجات الأسئلة داخل الشريحة الواحدة، اكتب درجة كل سؤال بجواره.
 7. تحقق في النهاية من أن مجموع درجات الأسئلة يساوي 75 للجزء الموضوعي و25 للجزء المقالي، وأن ذلك مطابق لجدول الدرجات في الغلاف ولنموذج الإجابة.
 8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في تصميم القالب، وتُكتب بقية شرائح الأسئلة بالإنجليزية وفق البند الثاني عشر.
+9. **مربع درجة الجزء (إضافة معتمدة على القالب):** ضع مربعاً واحداً فقط لكل جزء، في **أول شريحة من الجزء فقط**، ولا تكرره في بقية شرائح الجزء:
+   - **الشكل:** جدول صغير من خانتين متراكبتين، عرضه نحو 2 سم، بحدود سوداء: الخانة العليا بيضاء **فارغة** ليكتب فيها المصحح درجة الطالب، والخانة السفلى فيها **الدرجة النهائية للجزء** بخط Sakkal Majalla عريض، بنفس لون تظليل شريط عنوان الجزء، والنص في الوسط.
+   - **المكان:** أعلى يسار الشريحة بمحاذاة شريط عنوان الجزء («الجزء: …» و«لكل مفردة …»)، مع تقليص عرض الشريط من جهة اليسار بقدر المربع فقط، دون تغيير نصه أو خطه أو لونه، ودون أن يغطي المربع أي سؤال أو يصغّر خط الأسئلة.
+   - **الدرجة في الخانة السفلى:** مطابقة لجدول الدرجات في الغلاف: اختبار نهاية الفصل: الموضوعي 75 والمقالي 25. اللغة الإنجليزية: Reading 60 وWriting 40. الاختبار التكويني: الموضوعي 20، ولا يوجد مربع للمقالي لأنه لا يوجد جزء مقالي. الاختبار التكويني في اللغة الإنجليزية: Reading 12 وWriting 8.
+   - لا تكتب أي درجة في الخانة العليا، ولا تضع المربع في نموذج الإجابة، ولا تضع مربعاً أمام كل سؤال؛ درجة المفردة مكتوبة أصلاً في شريط عنوان الشريحة.
 
 البنود 4 و5 و7 أعلاه خاصة باختبار نهاية الفصل؛ للاختبارين التكوينيين انظر البند العاشر.
 
@@ -841,7 +846,8 @@ var e={awaiting:1,revision:2,resub:3,received:4,review:5,ready:6};function t(e,t
 - لا تبدأ العمل قبل دراسة الملفات الثلاثة.
 - لا تخترع أهدافاً أو معلومات غير موجودة في المصادر.
 - لا تتجاهل أي هدف وارد في الخطة.
-- لا تغير قالب الاختبار المعتمد.
+- لا تغير قالب الاختبار المعتمد (عدا مربع درجة الجزء في البند 9 من «البيانات المتغيرة في القالب»).
+- لا تنسَ مربع درجة الجزء: مربع واحد في أول شريحة من كل جزء، خانته العليا فارغة وخانته السفلى مطابقة لدرجة الجزء في جدول الغلاف.
 - لا تتجاوز عدد الأسئلة المحدد للحلقة أو للاختبار التكويني.
 - لا تتجاوز أو تقل عن الدرجة الكلية المحددة لكل اختبار (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - لا تغير نسبة 75% المخصصة للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
@@ -1300,6 +1306,11 @@ The school template contains sample values that must be changed (without changin
 6. **"لكل مفردة … درجات" (marks per item) on each slide:** write the correct mark for that slide's questions according to your distribution. The value in the template (5 marks) is only an example and does not always fit; for example, in Cycle 1, 15 questions × 5 = only 75. If questions on one slide carry different marks, write each question's mark next to it.
 7. Finally, check that the question marks add up to 75 for the objective part and 25 for the written part, matching the marks table on the cover and the answer key.
 8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template's design; the rest of the question slides are written in English as set out in section 12.
+9. **Part mark box (an approved addition to the template):** add only one box per part, on **the first slide of the part only**, and do not repeat it on the part's other slides:
+   - **Shape:** a small table of two stacked cells, about 2 cm wide, with black borders: the top cell is white and **empty** for the marker to write the student's mark, and the bottom cell holds **the part's full mark** in bold Sakkal Majalla, in the same shading colour as the part heading bar, centred.
+   - **Place:** the top left of the slide, level with the part heading bar ("الجزء: …" and "لكل مفردة …"), narrowing the bar from its left side by the box's width only, without changing its text, font or colour, and without the box covering any question or shrinking the question font.
+   - **Mark in the bottom cell:** matching the marks table on the cover: end-of-semester exam: objective 75 and written 25. English: Reading 60 and Writing 40. Formative exam: objective 20, and no box for the written part because there is none. English formative exam: Reading 12 and Writing 8.
+   - Do not write any mark in the top cell, do not put the box in the answer key, and do not put a box next to each question; the mark per item is already written in the slide's heading bar.
 
 Items 4, 5 and 7 above are for the end-of-semester exam; for the formative exams see section 10.
 
@@ -1595,7 +1606,8 @@ I want 4 separate files delivered:
 - Do not start work before studying the three files.
 - Do not invent objectives or information that are not in the sources.
 - Do not ignore any objective in the plan.
-- Do not change the approved exam template.
+- Do not change the approved exam template (except the part mark box in item 9 of the template's variable details).
+- Do not forget the part mark box: one box on the first slide of each part, its top cell empty and its bottom cell matching the part's mark in the cover table.
 - Do not exceed the number of questions set for the cycle or for the formative exam.
 - Do not go above or below the total mark set for each exam (100 for the end-of-semester exam, 20 for a formative exam).
 - Do not change the 75% share for multiple choice in the end-of-semester exam (except English: see section 12).
@@ -2067,6 +2079,11 @@ I want 4 separate files delivered:
 6. **عبارة «لكل مفردة … درجات» في كل شريحة:** اكتب الدرجة الصحيحة لأسئلة تلك الشريحة وفق توزيعك. القيمة الموجودة في القالب (5 درجات) مثال فقط، ولا تصلح دائماً؛ فمثلاً في الحلقة الأولى 15 سؤالاً × 5 = 75 فقط. إذا اختلفت درجات الأسئلة داخل الشريحة الواحدة، اكتب درجة كل سؤال بجواره.
 7. تحقق في النهاية من أن مجموع درجات الأسئلة يساوي 75 للجزء الموضوعي و25 للجزء المقالي، وأن ذلك مطابق لجدول الدرجات في الغلاف ولنموذج الإجابة.
 8. **في اختبارات مادة اللغة الإنجليزية فقط:** استبدل عبارة «الجزء الموضوعي» بكلمة **Reading**، وعبارة «الجزء المقالي» بكلمة **Writing**، في عناوين الشرائح وفي جدول الدرجات في الغلاف، دون أي تغيير آخر في تصميم القالب، وتُكتب بقية شرائح الأسئلة بالإنجليزية وفق البند الثاني عشر.
+9. **مربع درجة الجزء (إضافة معتمدة على القالب):** ضع مربعاً واحداً فقط لكل جزء، في **أول شريحة من الجزء فقط**، ولا تكرره في بقية شرائح الجزء:
+   - **الشكل:** جدول صغير من خانتين متراكبتين، عرضه نحو 2 سم، بحدود سوداء: الخانة العليا بيضاء **فارغة** ليكتب فيها المصحح درجة الطالب، والخانة السفلى فيها **الدرجة النهائية للجزء** بخط Sakkal Majalla عريض، بنفس لون تظليل شريط عنوان الجزء، والنص في الوسط.
+   - **المكان:** أعلى يسار الشريحة بمحاذاة شريط عنوان الجزء («الجزء: …» و«لكل مفردة …»)، مع تقليص عرض الشريط من جهة اليسار بقدر المربع فقط، دون تغيير نصه أو خطه أو لونه، ودون أن يغطي المربع أي سؤال أو يصغّر خط الأسئلة.
+   - **الدرجة في الخانة السفلى:** مطابقة لجدول الدرجات في الغلاف: اختبار نهاية الفصل: الموضوعي 75 والمقالي 25. اللغة الإنجليزية: Reading 60 وWriting 40. الاختبار التكويني: الموضوعي 20، ولا يوجد مربع للمقالي لأنه لا يوجد جزء مقالي. الاختبار التكويني في اللغة الإنجليزية: Reading 12 وWriting 8.
+   - لا تكتب أي درجة في الخانة العليا، ولا تضع المربع في نموذج الإجابة، ولا تضع مربعاً أمام كل سؤال؛ درجة المفردة مكتوبة أصلاً في شريط عنوان الشريحة.
 
 البنود 4 و5 و7 أعلاه خاصة باختبار نهاية الفصل؛ للاختبارين التكوينيين انظر البند العاشر.
 
@@ -2362,7 +2379,8 @@ I want 4 separate files delivered:
 - لا تبدأ العمل قبل دراسة الملفات الثلاثة.
 - لا تخترع أهدافاً أو معلومات غير موجودة في المصادر.
 - لا تتجاهل أي هدف وارد في الخطة.
-- لا تغير قالب الاختبار المعتمد.
+- لا تغير قالب الاختبار المعتمد (عدا مربع درجة الجزء في البند 9 من «البيانات المتغيرة في القالب»).
+- لا تنسَ مربع درجة الجزء: مربع واحد في أول شريحة من كل جزء، خانته العليا فارغة وخانته السفلى مطابقة لدرجة الجزء في جدول الغلاف.
 - لا تتجاوز عدد الأسئلة المحدد للحلقة أو للاختبار التكويني.
 - لا تتجاوز أو تقل عن الدرجة الكلية المحددة لكل اختبار (100 لاختبار نهاية الفصل، و20 للاختبار التكويني).
 - لا تغير نسبة 75% المخصصة للاختيار من متعدد في اختبار نهاية الفصل (عدا مادة اللغة الإنجليزية: انظر البند الثاني عشر).
@@ -2820,6 +2838,11 @@ The school template contains sample values that must be changed (without changin
 6. **"لكل مفردة … درجات" (marks per item) on each slide:** write the correct mark for that slide's questions according to your distribution. The value in the template (5 marks) is only an example and does not always fit; for example, in Cycle 1, 15 questions × 5 = only 75. If questions on one slide carry different marks, write each question's mark next to it.
 7. Finally, check that the question marks add up to 75 for the objective part and 25 for the written part, matching the marks table on the cover and the answer key.
 8. **In English-subject exams only:** replace "الجزء الموضوعي" (objective part) with **Reading** and "الجزء المقالي" (written part) with **Writing**, in the slide headings and in the marks table on the cover, with no other change to the template's design; the rest of the question slides are written in English as set out in section 12.
+9. **Part mark box (an approved addition to the template):** add only one box per part, on **the first slide of the part only**, and do not repeat it on the part's other slides:
+   - **Shape:** a small table of two stacked cells, about 2 cm wide, with black borders: the top cell is white and **empty** for the marker to write the student's mark, and the bottom cell holds **the part's full mark** in bold Sakkal Majalla, in the same shading colour as the part heading bar, centred.
+   - **Place:** the top left of the slide, level with the part heading bar ("الجزء: …" and "لكل مفردة …"), narrowing the bar from its left side by the box's width only, without changing its text, font or colour, and without the box covering any question or shrinking the question font.
+   - **Mark in the bottom cell:** matching the marks table on the cover: end-of-semester exam: objective 75 and written 25. English: Reading 60 and Writing 40. Formative exam: objective 20, and no box for the written part because there is none. English formative exam: Reading 12 and Writing 8.
+   - Do not write any mark in the top cell, do not put the box in the answer key, and do not put a box next to each question; the mark per item is already written in the slide's heading bar.
 
 Items 4, 5 and 7 above are for the end-of-semester exam; for the formative exams see section 10.
 
@@ -3115,7 +3138,8 @@ I want 4 separate files delivered:
 - Do not start work before studying the three files.
 - Do not invent objectives or information that are not in the sources.
 - Do not ignore any objective in the plan.
-- Do not change the approved exam template.
+- Do not change the approved exam template (except the part mark box in item 9 of the template's variable details).
+- Do not forget the part mark box: one box on the first slide of each part, its top cell empty and its bottom cell matching the part's mark in the cover table.
 - Do not exceed the number of questions set for the cycle or for the formative exam.
 - Do not go above or below the total mark set for each exam (100 for the end-of-semester exam, 20 for a formative exam).
 - Do not change the 75% share for multiple choice in the end-of-semester exam (except English: see section 12).
